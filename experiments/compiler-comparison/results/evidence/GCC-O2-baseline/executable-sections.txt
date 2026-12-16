@@ -1,0 +1,32 @@
+/build/GCC-O2-baseline/counter  :
+section              size    addr
+.interp                28     792
+.note.gnu.property     32     824
+.note.gnu.build-id     36     856
+.note.ABI-tag          32     892
+.gnu.hash              40     928
+.dynsym               336     968
+.dynstr               291    1304
+.gnu.version           28    1596
+.gnu.version_r        144    1624
+.rela.dyn             240    1768
+.rela.plt             144    2008
+.init                  27    4096
+.plt                  112    4128
+.plt.got                8    4240
+.text                1347    4256
+.fini                  13    5604
+.rodata               172    8192
+.eh_frame_hdr         108    8364
+.eh_frame             456    8472
+.gcc_except_table      27    8928
+.init_array             8   15728
+.fini_array             8   15736
+.dynamic              528   15744
+.got                  112   16272
+.data                  24   16384
+.bss                   40   16416
+.comment               38       0
+Total                4379
+
+

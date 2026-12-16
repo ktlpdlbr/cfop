@@ -1,0 +1,68 @@
+[
+  {
+    "count": 0,
+    "seed": 7,
+    "consume_limit": null,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 0,
+    "checksum": 0,
+    "complete": true
+  },
+  {
+    "count": 1,
+    "seed": 7,
+    "consume_limit": null,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 1,
+    "checksum": 7,
+    "complete": true
+  },
+  {
+    "count": 17,
+    "seed": 7,
+    "consume_limit": null,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 17,
+    "checksum": 255,
+    "complete": true
+  },
+  {
+    "count": 17,
+    "seed": 41,
+    "consume_limit": null,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 17,
+    "checksum": 833,
+    "complete": true
+  },
+  {
+    "count": 17,
+    "seed": 7,
+    "consume_limit": 3,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 3,
+    "checksum": 24,
+    "complete": false
+  },
+  {
+    "count": 17,
+    "seed": 7,
+    "consume_limit": 0,
+    "frame_bytes": 72,
+    "allocations": 1,
+    "deallocations": 1,
+    "yielded": 0,
+    "checksum": 0,
+    "complete": false
+  }
+]

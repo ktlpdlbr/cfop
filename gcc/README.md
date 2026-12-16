@@ -2,6 +2,13 @@
 This README details how to run our Coroutine Frame-Oriented Programming (CFOP) PoC.
 This PoC demonstrates one of the main techniques under CFOP: how to achieve arbitrary code execution exploiting coroutines (calling arbitrary functions with arbitrary arguments).
 
+## Defensive builds
+
+For AddressSanitizer diagnostics and a separate bounds-safe input variant, see
+[ASAN.md](ASAN.md). Use `make safe-asan` to build the fixed, instrumented program
+`gccpoc-safe-asan`. The default `make` target keeps the original deliberately
+unsafe input path for the research artifact.
+
 Note: this is a minimal reproducible example with a single arbitrary call, but it is possible to create exploits with an infinite number of arbitrary calls too.
 
 ## PoC Explanation

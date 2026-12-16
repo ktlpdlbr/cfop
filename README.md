@@ -20,6 +20,14 @@ In total, there are seven different artifacts, composed of five PoC exploits and
 
 **Every file comes with its own README**
 
+# Independent Compiler Comparison
+
+The [benign GCC/Clang coroutine experiment](experiments/compiler-comparison/README.md)
+compares frame allocations, generated code sizes, and emitted security
+instrumentation at `-O0` and `-O2`. It includes a reproducible runner,
+[measured results](experiments/compiler-comparison/results/table.md), and raw
+compiler evidence.
+
 # Requirements
 In general, Docker and Podman are the only software requirements needed. 
 We tested our artifacts in a Ubuntu 24.04 machine with a 20-core i9-12900H CPU and 32GB of RAM, and a Microsoft Windows 11 Pro machine with 4-core i7-1165G7 CPU and 32GB of RAM (only for *msvc*). 

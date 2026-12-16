@@ -1,0 +1,5 @@
+0000000000000000 r .LCPI1_0
+0000000000000010 r .LCPI1_1
+0000000000000000 000000000000004a T benign_counter(unsigned int, unsigned int)
+00000000000000d0 000000000000000e t benign_counter(unsigned int, unsigned int) [clone .destroy]
+0000000000000050 000000000000007c t benign_counter(unsigned int, unsigned int) [clone .resume]

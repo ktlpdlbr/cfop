@@ -1,0 +1,29 @@
+0000000000000000 0000000000000008 V DW.ref.__gxx_personality_v0
+0000000000000105 0000000000000385 t benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]
+000000000000048a 000000000000002f t benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]
+0000000000000000 0000000000000105 T benign_counter(unsigned int, unsigned int)
+0000000000000000 000000000000000b W Counter::promise_type::return_void()
+0000000000000000 0000000000000017 W Counter::promise_type::yield_value(unsigned int)
+0000000000000000 000000000000000b W Counter::promise_type::final_suspend()
+0000000000000000 000000000000000b W Counter::promise_type::initial_suspend()
+0000000000000000 0000000000000034 W Counter::promise_type::get_return_object()
+0000000000000000 0000000000000015 W Counter::promise_type::promise_type()
+0000000000000000 0000000000000015 W Counter::promise_type::promise_type()
+0000000000000000 n Counter::promise_type::promise_type()
+0000000000000000 000000000000001a W Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)
+0000000000000000 000000000000001a W Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)
+0000000000000000 n Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)
+0000000000000000 000000000000002b W Counter::~Counter()
+0000000000000000 000000000000002b W Counter::~Counter()
+0000000000000000 n Counter::~Counter()
+0000000000000000 000000000000000f W std::__n4861::suspend_always::await_ready() const
+0000000000000000 000000000000000b W std::__n4861::suspend_always::await_resume() const
+0000000000000000 000000000000000f W std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const
+0000000000000000 0000000000000011 W std::__n4861::coroutine_handle<Counter::promise_type>::address() const
+0000000000000000 000000000000001f W std::__n4861::coroutine_handle<Counter::promise_type>::destroy() const
+0000000000000000 0000000000000022 W std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const
+0000000000000000 0000000000000017 W std::__n4861::coroutine_handle<Counter::promise_type>::operator bool() const
+0000000000000000 0000000000000021 W std::array<unsigned int, 8ul>::operator[](unsigned long)
+0000000000000000 000000000000001e W std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)
+0000000000000000 0000000000000022 W std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)
+0000000000000000 000000000000001e W std::__n4861::coroutine_handle<void>::from_address(void*)

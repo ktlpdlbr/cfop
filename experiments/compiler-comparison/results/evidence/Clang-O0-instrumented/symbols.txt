@@ -1,0 +1,25 @@
+0000000000000000 0000000000000008 V DW.ref.__gxx_personality_v0
+0000000000000000 r GCC_except_table2
+0000000000000000 000000000000053c T benign_counter(unsigned int, unsigned int)
+0000000000000e40 0000000000000417 t benign_counter(unsigned int, unsigned int) [clone .cleanup]
+0000000000000a20 000000000000041f t benign_counter(unsigned int, unsigned int) [clone .destroy]
+0000000000000630 00000000000003e5 t benign_counter(unsigned int, unsigned int) [clone .resume]
+0000000000000000 000000000000000e W Counter::promise_type::return_void()
+0000000000000000 000000000000001a W Counter::promise_type::yield_value(unsigned int)
+0000000000000000 000000000000000e W Counter::promise_type::final_suspend()
+0000000000000000 000000000000000e W Counter::promise_type::initial_suspend()
+0000000000000000 0000000000000059 W Counter::promise_type::get_return_object()
+0000000000000000 0000000000000018 W Counter::promise_type::promise_type()
+0000000000000000 0000000000000049 W Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)
+0000000000000000 0000000000000012 W std::__n4861::suspend_always::await_ready() const
+0000000000000000 000000000000000e W std::__n4861::suspend_always::await_resume() const
+0000000000000000 0000000000000012 W std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const
+0000000000000000 0000000000000015 W std::__n4861::coroutine_handle<Counter::promise_type>::address() const
+0000000000000000 000000000000002f W std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const
+0000000000000000 0000000000000021 W std::array<unsigned int, 8ul>::operator[](unsigned long)
+0000000000000000 0000000000000057 W std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)
+0000000000000000 000000000000005b W std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)
+0000000000000000 0000000000000019 W std::__n4861::coroutine_handle<Counter::promise_type>::coroutine_handle()
+0000000000000000 0000000000000057 W std::__n4861::coroutine_handle<void>::from_address(void*)
+0000000000000000 0000000000000019 W std::__n4861::coroutine_handle<void>::coroutine_handle()
+0000000000000000 0000000000000012 W __clang_call_terminate

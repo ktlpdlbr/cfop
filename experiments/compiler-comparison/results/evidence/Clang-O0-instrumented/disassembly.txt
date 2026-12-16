@@ -1,0 +1,1455 @@
+
+/build/Clang-O0-instrumented/coroutine.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <benign_counter(unsigned int, unsigned int)>:
+       0:	f3 0f 1e fa          	endbr64
+       4:	55                   	push   rbp
+       5:	48 89 e5             	mov    rbp,rsp
+       8:	48 81 ec 40 01 00 00 	sub    rsp,0x140
+       f:	48 89 bd 70 ff ff ff 	mov    QWORD PTR [rbp-0x90],rdi
+      16:	48 89 f8             	mov    rax,rdi
+      19:	48 89 85 78 ff ff ff 	mov    QWORD PTR [rbp-0x88],rax
+      20:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+      29:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+      2d:	48 89 7d b0          	mov    QWORD PTR [rbp-0x50],rdi
+      31:	89 75 ac             	mov    DWORD PTR [rbp-0x54],esi
+      34:	89 55 a8             	mov    DWORD PTR [rbp-0x58],edx
+      37:	31 c0                	xor    eax,eax
+      39:	b1 01                	mov    cl,0x1
+      3b:	f6 c1 01             	test   cl,0x1
+      3e:	48 89 45 80          	mov    QWORD PTR [rbp-0x80],rax
+      42:	75 0d                	jne    51 <benign_counter(unsigned int, unsigned int)+0x51>
+      44:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+      48:	48 89 85 68 ff ff ff 	mov    QWORD PTR [rbp-0x98],rax
+      4f:	eb 1f                	jmp    70 <benign_counter(unsigned int, unsigned int)+0x70>
+      51:	bf 48 00 00 00       	mov    edi,0x48
+      56:	e8 00 00 00 00       	call   5b <benign_counter(unsigned int, unsigned int)+0x5b>	57: R_X86_64_PLT32	Counter::promise_type::operator new(unsigned long)-0x4
+      5b:	48 89 85 60 ff ff ff 	mov    QWORD PTR [rbp-0xa0],rax
+      62:	48 8b 85 60 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa0]
+      69:	48 89 85 68 ff ff ff 	mov    QWORD PTR [rbp-0x98],rax
+      70:	48 8b 85 68 ff ff ff 	mov    rax,QWORD PTR [rbp-0x98]
+      77:	48 89 85 58 ff ff ff 	mov    QWORD PTR [rbp-0xa8],rax
+      7e:	48 8d 0d ab 05 00 00 	lea    rcx,[rip+0x5ab]        # 630 <benign_counter(unsigned int, unsigned int) [clone .resume]>
+      85:	48 89 08             	mov    QWORD PTR [rax],rcx
+      88:	40 b6 01             	mov    sil,0x1
+      8b:	48 8d 0d ae 0d 00 00 	lea    rcx,[rip+0xdae]        # e40 <benign_counter(unsigned int, unsigned int) [clone .cleanup]>
+      92:	48 8d 15 87 09 00 00 	lea    rdx,[rip+0x987]        # a20 <benign_counter(unsigned int, unsigned int) [clone .destroy]>
+      99:	40 f6 c6 01          	test   sil,0x1
+      9d:	48 0f 45 ca          	cmovne rcx,rdx
+      a1:	48 89 48 08          	mov    QWORD PTR [rax+0x8],rcx
+      a5:	48 8b 85 58 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa8]
+      ac:	48 89 c1             	mov    rcx,rax
+      af:	48 83 c1 34          	add    rcx,0x34
+      b3:	48 89 8d 18 ff ff ff 	mov    QWORD PTR [rbp-0xe8],rcx
+      ba:	48 89 c1             	mov    rcx,rax
+      bd:	48 83 c1 38          	add    rcx,0x38
+      c1:	48 89 8d 20 ff ff ff 	mov    QWORD PTR [rbp-0xe0],rcx
+      c8:	48 89 c1             	mov    rcx,rax
+      cb:	48 83 c1 41          	add    rcx,0x41
+      cf:	48 89 8d 28 ff ff ff 	mov    QWORD PTR [rbp-0xd8],rcx
+      d6:	48 89 c1             	mov    rcx,rax
+      d9:	48 83 c1 14          	add    rcx,0x14
+      dd:	48 89 8d 30 ff ff ff 	mov    QWORD PTR [rbp-0xd0],rcx
+      e4:	48 89 c1             	mov    rcx,rax
+      e7:	48 83 c1 3c          	add    rcx,0x3c
+      eb:	48 89 8d 38 ff ff ff 	mov    QWORD PTR [rbp-0xc8],rcx
+      f2:	48 89 c1             	mov    rcx,rax
+      f5:	48 83 c1 42          	add    rcx,0x42
+      f9:	48 89 8d 40 ff ff ff 	mov    QWORD PTR [rbp-0xc0],rcx
+     100:	48 89 c1             	mov    rcx,rax
+     103:	48 83 c1 43          	add    rcx,0x43
+     107:	48 89 8d 48 ff ff ff 	mov    QWORD PTR [rbp-0xb8],rcx
+     10e:	48 83 c0 10          	add    rax,0x10
+     112:	48 89 85 50 ff ff ff 	mov    QWORD PTR [rbp-0xb0],rax
+     119:	48 8b bd 50 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb0]
+     120:	48 8b 85 20 ff ff ff 	mov    rax,QWORD PTR [rbp-0xe0]
+     127:	48 8b 8d 18 ff ff ff 	mov    rcx,QWORD PTR [rbp-0xe8]
+     12e:	8b 55 ac             	mov    edx,DWORD PTR [rbp-0x54]
+     131:	89 11                	mov    DWORD PTR [rcx],edx
+     133:	8b 4d a8             	mov    ecx,DWORD PTR [rbp-0x58]
+     136:	89 08                	mov    DWORD PTR [rax],ecx
+     138:	e8 00 00 00 00       	call   13d <benign_counter(unsigned int, unsigned int)+0x13d>	139: R_X86_64_PLT32	Counter::promise_type::promise_type()-0x4
+     13d:	48 8b bd 70 ff ff ff 	mov    rdi,QWORD PTR [rbp-0x90]
+     144:	48 8b b5 50 ff ff ff 	mov    rsi,QWORD PTR [rbp-0xb0]
+     14b:	e8 00 00 00 00       	call   150 <benign_counter(unsigned int, unsigned int)+0x150>	14c: R_X86_64_PLT32	Counter::promise_type::get_return_object()-0x4
+     150:	48 8b bd 50 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb0]
+     157:	e8 00 00 00 00       	call   15c <benign_counter(unsigned int, unsigned int)+0x15c>	158: R_X86_64_PLT32	Counter::promise_type::initial_suspend()-0x4
+     15c:	48 8b bd 28 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd8]
+     163:	e8 00 00 00 00       	call   168 <benign_counter(unsigned int, unsigned int)+0x168>	164: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     168:	a8 01                	test   al,0x1
+     16a:	75 51                	jne    1bd <benign_counter(unsigned int, unsigned int)+0x1bd>
+     16c:	48 8b 85 58 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa8]
+     173:	c6 40 40 00          	mov    BYTE PTR [rax+0x40],0x0
+     177:	48 8b b5 58 ff ff ff 	mov    rsi,QWORD PTR [rbp-0xa8]
+     17e:	48 8b bd 28 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd8]
+     185:	e8 b6 03 00 00       	call   540 <benign_counter(unsigned int, unsigned int)+0x540>
+     18a:	eb 00                	jmp    18c <benign_counter(unsigned int, unsigned int)+0x18c>
+     18c:	eb 00                	jmp    18e <benign_counter(unsigned int, unsigned int)+0x18e>
+     18e:	31 c0                	xor    eax,eax
+     190:	84 c0                	test   al,al
+     192:	75 29                	jne    1bd <benign_counter(unsigned int, unsigned int)+0x1bd>
+     194:	eb 00                	jmp    196 <benign_counter(unsigned int, unsigned int)+0x196>
+     196:	b0 01                	mov    al,0x1
+     198:	84 c0                	test   al,al
+     19a:	0f 85 71 03 00 00    	jne    511 <benign_counter(unsigned int, unsigned int)+0x511>
+     1a0:	eb 00                	jmp    1a2 <benign_counter(unsigned int, unsigned int)+0x1a2>
+     1a2:	b8 02 00 00 00       	mov    eax,0x2
+     1a7:	89 85 14 ff ff ff    	mov    DWORD PTR [rbp-0xec],eax
+     1ad:	eb 00                	jmp    1af <benign_counter(unsigned int, unsigned int)+0x1af>
+     1af:	8b 85 14 ff ff ff    	mov    eax,DWORD PTR [rbp-0xec]
+     1b5:	89 85 10 ff ff ff    	mov    DWORD PTR [rbp-0xf0],eax
+     1bb:	eb 20                	jmp    1dd <benign_counter(unsigned int, unsigned int)+0x1dd>
+     1bd:	48 8b bd 28 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd8]
+     1c4:	e8 00 00 00 00       	call   1c9 <benign_counter(unsigned int, unsigned int)+0x1c9>	1c5: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     1c9:	31 c0                	xor    eax,eax
+     1cb:	89 85 0c ff ff ff    	mov    DWORD PTR [rbp-0xf4],eax
+     1d1:	8b 85 0c ff ff ff    	mov    eax,DWORD PTR [rbp-0xf4]
+     1d7:	89 85 10 ff ff ff    	mov    DWORD PTR [rbp-0xf0],eax
+     1dd:	8b 85 10 ff ff ff    	mov    eax,DWORD PTR [rbp-0xf0]
+     1e3:	83 f8 00             	cmp    eax,0x0
+     1e6:	89 85 08 ff ff ff    	mov    DWORD PTR [rbp-0xf8],eax
+     1ec:	74 11                	je     1ff <benign_counter(unsigned int, unsigned int)+0x1ff>
+     1ee:	8b 85 08 ff ff ff    	mov    eax,DWORD PTR [rbp-0xf8]
+     1f4:	89 85 04 ff ff ff    	mov    DWORD PTR [rbp-0xfc],eax
+     1fa:	e9 d8 02 00 00       	jmp    4d7 <benign_counter(unsigned int, unsigned int)+0x4d7>
+     1ff:	48 8b bd 30 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd0]
+     206:	31 f6                	xor    esi,esi
+     208:	ba 20 00 00 00       	mov    edx,0x20
+     20d:	e8 00 00 00 00       	call   212 <benign_counter(unsigned int, unsigned int)+0x212>	20e: R_X86_64_PLT32	memset-0x4
+     212:	c7 45 94 00 00 00 00 	mov    DWORD PTR [rbp-0x6c],0x0
+     219:	48 8b 8d 30 ff ff ff 	mov    rcx,QWORD PTR [rbp-0xd0]
+     220:	8b 45 94             	mov    eax,DWORD PTR [rbp-0x6c]
+     223:	48 89 4d d0          	mov    QWORD PTR [rbp-0x30],rcx
+     227:	48 83 f8 08          	cmp    rax,0x8
+     22b:	72 02                	jb     22f <benign_counter(unsigned int, unsigned int)+0x22f>
+     22d:	eb 36                	jmp    265 <benign_counter(unsigned int, unsigned int)+0x265>
+     22f:	48 8b bd 30 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd0]
+     236:	48 8b 85 20 ff ff ff 	mov    rax,QWORD PTR [rbp-0xe0]
+     23d:	8b 00                	mov    eax,DWORD PTR [rax]
+     23f:	03 45 94             	add    eax,DWORD PTR [rbp-0x6c]
+     242:	89 85 00 ff ff ff    	mov    DWORD PTR [rbp-0x100],eax
+     248:	8b 45 94             	mov    eax,DWORD PTR [rbp-0x6c]
+     24b:	89 c6                	mov    esi,eax
+     24d:	e8 00 00 00 00       	call   252 <benign_counter(unsigned int, unsigned int)+0x252>	24e: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     252:	8b 8d 00 ff ff ff    	mov    ecx,DWORD PTR [rbp-0x100]
+     258:	89 08                	mov    DWORD PTR [rax],ecx
+     25a:	8b 45 94             	mov    eax,DWORD PTR [rbp-0x6c]
+     25d:	83 c0 01             	add    eax,0x1
+     260:	89 45 94             	mov    DWORD PTR [rbp-0x6c],eax
+     263:	eb b4                	jmp    219 <benign_counter(unsigned int, unsigned int)+0x219>
+     265:	48 8b 85 38 ff ff ff 	mov    rax,QWORD PTR [rbp-0xc8]
+     26c:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+     272:	48 8b 8d 18 ff ff ff 	mov    rcx,QWORD PTR [rbp-0xe8]
+     279:	48 8b 85 38 ff ff ff 	mov    rax,QWORD PTR [rbp-0xc8]
+     280:	8b 00                	mov    eax,DWORD PTR [rax]
+     282:	3b 01                	cmp    eax,DWORD PTR [rcx]
+     284:	72 1e                	jb     2a4 <benign_counter(unsigned int, unsigned int)+0x2a4>
+     286:	b8 07 00 00 00       	mov    eax,0x7
+     28b:	89 85 fc fe ff ff    	mov    DWORD PTR [rbp-0x104],eax
+     291:	eb 00                	jmp    293 <benign_counter(unsigned int, unsigned int)+0x293>
+     293:	8b 85 fc fe ff ff    	mov    eax,DWORD PTR [rbp-0x104]
+     299:	89 85 f8 fe ff ff    	mov    DWORD PTR [rbp-0x108],eax
+     29f:	e9 0b 01 00 00       	jmp    3af <benign_counter(unsigned int, unsigned int)+0x3af>
+     2a4:	48 8b bd 30 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd0]
+     2ab:	48 8b 85 38 ff ff ff 	mov    rax,QWORD PTR [rbp-0xc8]
+     2b2:	8b 00                	mov    eax,DWORD PTR [rax]
+     2b4:	89 c6                	mov    esi,eax
+     2b6:	48 89 7d c8          	mov    QWORD PTR [rbp-0x38],rdi
+     2ba:	48 83 e6 07          	and    rsi,0x7
+     2be:	e8 00 00 00 00       	call   2c3 <benign_counter(unsigned int, unsigned int)+0x2c3>	2bf: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     2c3:	48 8b bd 50 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb0]
+     2ca:	8b 30                	mov    esi,DWORD PTR [rax]
+     2cc:	e8 00 00 00 00       	call   2d1 <benign_counter(unsigned int, unsigned int)+0x2d1>	2cd: R_X86_64_PLT32	Counter::promise_type::yield_value(unsigned int)-0x4
+     2d1:	48 8b bd 40 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xc0]
+     2d8:	e8 00 00 00 00       	call   2dd <benign_counter(unsigned int, unsigned int)+0x2dd>	2d9: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     2dd:	a8 01                	test   al,0x1
+     2df:	75 51                	jne    332 <benign_counter(unsigned int, unsigned int)+0x332>
+     2e1:	48 8b 85 58 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa8]
+     2e8:	c6 40 40 01          	mov    BYTE PTR [rax+0x40],0x1
+     2ec:	48 8b b5 58 ff ff ff 	mov    rsi,QWORD PTR [rbp-0xa8]
+     2f3:	48 8b bd 40 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xc0]
+     2fa:	e8 91 02 00 00       	call   590 <benign_counter(unsigned int, unsigned int)+0x590>
+     2ff:	eb 00                	jmp    301 <benign_counter(unsigned int, unsigned int)+0x301>
+     301:	eb 00                	jmp    303 <benign_counter(unsigned int, unsigned int)+0x303>
+     303:	31 c0                	xor    eax,eax
+     305:	84 c0                	test   al,al
+     307:	75 29                	jne    332 <benign_counter(unsigned int, unsigned int)+0x332>
+     309:	eb 00                	jmp    30b <benign_counter(unsigned int, unsigned int)+0x30b>
+     30b:	b0 01                	mov    al,0x1
+     30d:	84 c0                	test   al,al
+     30f:	0f 85 fc 01 00 00    	jne    511 <benign_counter(unsigned int, unsigned int)+0x511>
+     315:	eb 00                	jmp    317 <benign_counter(unsigned int, unsigned int)+0x317>
+     317:	b8 02 00 00 00       	mov    eax,0x2
+     31c:	89 85 f4 fe ff ff    	mov    DWORD PTR [rbp-0x10c],eax
+     322:	eb 00                	jmp    324 <benign_counter(unsigned int, unsigned int)+0x324>
+     324:	8b 85 f4 fe ff ff    	mov    eax,DWORD PTR [rbp-0x10c]
+     32a:	89 85 f0 fe ff ff    	mov    DWORD PTR [rbp-0x110],eax
+     330:	eb 20                	jmp    352 <benign_counter(unsigned int, unsigned int)+0x352>
+     332:	48 8b bd 40 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xc0]
+     339:	e8 00 00 00 00       	call   33e <benign_counter(unsigned int, unsigned int)+0x33e>	33a: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     33e:	31 c0                	xor    eax,eax
+     340:	89 85 ec fe ff ff    	mov    DWORD PTR [rbp-0x114],eax
+     346:	8b 85 ec fe ff ff    	mov    eax,DWORD PTR [rbp-0x114]
+     34c:	89 85 f0 fe ff ff    	mov    DWORD PTR [rbp-0x110],eax
+     352:	8b 85 f0 fe ff ff    	mov    eax,DWORD PTR [rbp-0x110]
+     358:	83 f8 00             	cmp    eax,0x0
+     35b:	89 85 e8 fe ff ff    	mov    DWORD PTR [rbp-0x118],eax
+     361:	74 0e                	je     371 <benign_counter(unsigned int, unsigned int)+0x371>
+     363:	8b 85 e8 fe ff ff    	mov    eax,DWORD PTR [rbp-0x118]
+     369:	89 85 f8 fe ff ff    	mov    DWORD PTR [rbp-0x108],eax
+     36f:	eb 3e                	jmp    3af <benign_counter(unsigned int, unsigned int)+0x3af>
+     371:	48 8b bd 30 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xd0]
+     378:	48 8b 85 38 ff ff ff 	mov    rax,QWORD PTR [rbp-0xc8]
+     37f:	48 89 7d c0          	mov    QWORD PTR [rbp-0x40],rdi
+     383:	8b 00                	mov    eax,DWORD PTR [rax]
+     385:	89 c6                	mov    esi,eax
+     387:	48 89 7d b8          	mov    QWORD PTR [rbp-0x48],rdi
+     38b:	48 83 e6 07          	and    rsi,0x7
+     38f:	e8 00 00 00 00       	call   394 <benign_counter(unsigned int, unsigned int)+0x394>	390: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     394:	8b 08                	mov    ecx,DWORD PTR [rax]
+     396:	48 83 c1 08          	add    rcx,0x8
+     39a:	89 08                	mov    DWORD PTR [rax],ecx
+     39c:	48 8b 85 38 ff ff ff 	mov    rax,QWORD PTR [rbp-0xc8]
+     3a3:	8b 08                	mov    ecx,DWORD PTR [rax]
+     3a5:	83 c1 01             	add    ecx,0x1
+     3a8:	89 08                	mov    DWORD PTR [rax],ecx
+     3aa:	e9 c3 fe ff ff       	jmp    272 <benign_counter(unsigned int, unsigned int)+0x272>
+     3af:	8b 85 f8 fe ff ff    	mov    eax,DWORD PTR [rbp-0x108]
+     3b5:	83 f8 07             	cmp    eax,0x7
+     3b8:	89 85 e4 fe ff ff    	mov    DWORD PTR [rbp-0x11c],eax
+     3be:	74 0e                	je     3ce <benign_counter(unsigned int, unsigned int)+0x3ce>
+     3c0:	8b 85 e4 fe ff ff    	mov    eax,DWORD PTR [rbp-0x11c]
+     3c6:	89 85 e0 fe ff ff    	mov    DWORD PTR [rbp-0x120],eax
+     3cc:	eb 16                	jmp    3e4 <benign_counter(unsigned int, unsigned int)+0x3e4>
+     3ce:	31 c0                	xor    eax,eax
+     3d0:	89 85 dc fe ff ff    	mov    DWORD PTR [rbp-0x124],eax
+     3d6:	eb 00                	jmp    3d8 <benign_counter(unsigned int, unsigned int)+0x3d8>
+     3d8:	8b 85 dc fe ff ff    	mov    eax,DWORD PTR [rbp-0x124]
+     3de:	89 85 e0 fe ff ff    	mov    DWORD PTR [rbp-0x120],eax
+     3e4:	8b 85 e0 fe ff ff    	mov    eax,DWORD PTR [rbp-0x120]
+     3ea:	83 f8 00             	cmp    eax,0x0
+     3ed:	89 85 d8 fe ff ff    	mov    DWORD PTR [rbp-0x128],eax
+     3f3:	74 11                	je     406 <benign_counter(unsigned int, unsigned int)+0x406>
+     3f5:	8b 85 d8 fe ff ff    	mov    eax,DWORD PTR [rbp-0x128]
+     3fb:	89 85 04 ff ff ff    	mov    DWORD PTR [rbp-0xfc],eax
+     401:	e9 d1 00 00 00       	jmp    4d7 <benign_counter(unsigned int, unsigned int)+0x4d7>
+     406:	48 8b bd 50 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb0]
+     40d:	e8 00 00 00 00       	call   412 <benign_counter(unsigned int, unsigned int)+0x412>	40e: R_X86_64_PLT32	Counter::promise_type::return_void()-0x4
+     412:	48 8b bd 50 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb0]
+     419:	e8 00 00 00 00       	call   41e <benign_counter(unsigned int, unsigned int)+0x41e>	41a: R_X86_64_PLT32	Counter::promise_type::final_suspend()-0x4
+     41e:	48 8b bd 48 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb8]
+     425:	e8 00 00 00 00       	call   42a <benign_counter(unsigned int, unsigned int)+0x42a>	426: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     42a:	a8 01                	test   al,0x1
+     42c:	75 54                	jne    482 <benign_counter(unsigned int, unsigned int)+0x482>
+     42e:	48 8b 85 58 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa8]
+     435:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+     43c:	48 8b b5 58 ff ff ff 	mov    rsi,QWORD PTR [rbp-0xa8]
+     443:	48 8b bd 48 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb8]
+     44a:	e8 91 01 00 00       	call   5e0 <benign_counter(unsigned int, unsigned int)+0x5e0>
+     44f:	eb 00                	jmp    451 <benign_counter(unsigned int, unsigned int)+0x451>
+     451:	eb 00                	jmp    453 <benign_counter(unsigned int, unsigned int)+0x453>
+     453:	31 c0                	xor    eax,eax
+     455:	84 c0                	test   al,al
+     457:	75 29                	jne    482 <benign_counter(unsigned int, unsigned int)+0x482>
+     459:	eb 00                	jmp    45b <benign_counter(unsigned int, unsigned int)+0x45b>
+     45b:	b0 01                	mov    al,0x1
+     45d:	84 c0                	test   al,al
+     45f:	0f 85 ac 00 00 00    	jne    511 <benign_counter(unsigned int, unsigned int)+0x511>
+     465:	eb 00                	jmp    467 <benign_counter(unsigned int, unsigned int)+0x467>
+     467:	b8 02 00 00 00       	mov    eax,0x2
+     46c:	89 85 d4 fe ff ff    	mov    DWORD PTR [rbp-0x12c],eax
+     472:	eb 00                	jmp    474 <benign_counter(unsigned int, unsigned int)+0x474>
+     474:	8b 85 d4 fe ff ff    	mov    eax,DWORD PTR [rbp-0x12c]
+     47a:	89 85 d0 fe ff ff    	mov    DWORD PTR [rbp-0x130],eax
+     480:	eb 20                	jmp    4a2 <benign_counter(unsigned int, unsigned int)+0x4a2>
+     482:	48 8b bd 48 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xb8]
+     489:	e8 00 00 00 00       	call   48e <benign_counter(unsigned int, unsigned int)+0x48e>	48a: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     48e:	31 c0                	xor    eax,eax
+     490:	89 85 cc fe ff ff    	mov    DWORD PTR [rbp-0x134],eax
+     496:	8b 85 cc fe ff ff    	mov    eax,DWORD PTR [rbp-0x134]
+     49c:	89 85 d0 fe ff ff    	mov    DWORD PTR [rbp-0x130],eax
+     4a2:	8b 85 d0 fe ff ff    	mov    eax,DWORD PTR [rbp-0x130]
+     4a8:	83 f8 00             	cmp    eax,0x0
+     4ab:	89 85 c8 fe ff ff    	mov    DWORD PTR [rbp-0x138],eax
+     4b1:	74 0e                	je     4c1 <benign_counter(unsigned int, unsigned int)+0x4c1>
+     4b3:	8b 85 c8 fe ff ff    	mov    eax,DWORD PTR [rbp-0x138]
+     4b9:	89 85 04 ff ff ff    	mov    DWORD PTR [rbp-0xfc],eax
+     4bf:	eb 16                	jmp    4d7 <benign_counter(unsigned int, unsigned int)+0x4d7>
+     4c1:	31 c0                	xor    eax,eax
+     4c3:	89 85 c4 fe ff ff    	mov    DWORD PTR [rbp-0x13c],eax
+     4c9:	eb 00                	jmp    4cb <benign_counter(unsigned int, unsigned int)+0x4cb>
+     4cb:	8b 85 c4 fe ff ff    	mov    eax,DWORD PTR [rbp-0x13c]
+     4d1:	89 85 04 ff ff ff    	mov    DWORD PTR [rbp-0xfc],eax
+     4d7:	48 8b 85 58 ff ff ff 	mov    rax,QWORD PTR [rbp-0xa8]
+     4de:	8b 8d 04 ff ff ff    	mov    ecx,DWORD PTR [rbp-0xfc]
+     4e4:	89 8d c0 fe ff ff    	mov    DWORD PTR [rbp-0x140],ecx
+     4ea:	48 83 f8 00          	cmp    rax,0x0
+     4ee:	74 11                	je     501 <benign_counter(unsigned int, unsigned int)+0x501>
+     4f0:	48 8b bd 58 ff ff ff 	mov    rdi,QWORD PTR [rbp-0xa8]
+     4f7:	be 48 00 00 00       	mov    esi,0x48
+     4fc:	e8 00 00 00 00       	call   501 <benign_counter(unsigned int, unsigned int)+0x501>	4fd: R_X86_64_PLT32	Counter::promise_type::operator delete(void*, unsigned long)-0x4
+     501:	8b 85 c0 fe ff ff    	mov    eax,DWORD PTR [rbp-0x140]
+     507:	85 c0                	test   eax,eax
+     509:	74 04                	je     50f <benign_counter(unsigned int, unsigned int)+0x50f>
+     50b:	eb 00                	jmp    50d <benign_counter(unsigned int, unsigned int)+0x50d>
+     50d:	eb 02                	jmp    511 <benign_counter(unsigned int, unsigned int)+0x511>
+     50f:	eb 00                	jmp    511 <benign_counter(unsigned int, unsigned int)+0x511>
+     511:	eb 00                	jmp    513 <benign_counter(unsigned int, unsigned int)+0x513>
+     513:	eb 00                	jmp    515 <benign_counter(unsigned int, unsigned int)+0x515>
+     515:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+     51e:	48 8b 4d f8          	mov    rcx,QWORD PTR [rbp-0x8]
+     522:	48 39 c8             	cmp    rax,rcx
+     525:	75 10                	jne    537 <benign_counter(unsigned int, unsigned int)+0x537>
+     527:	48 8b 85 78 ff ff ff 	mov    rax,QWORD PTR [rbp-0x88]
+     52e:	48 81 c4 40 01 00 00 	add    rsp,0x140
+     535:	5d                   	pop    rbp
+     536:	c3                   	ret
+     537:	e8 00 00 00 00       	call   53c <benign_counter(unsigned int, unsigned int)+0x53c>	538: R_X86_64_PLT32	__stack_chk_fail-0x4
+     53c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+     540:	48 83 ec 28          	sub    rsp,0x28
+     544:	48 89 7c 24 20       	mov    QWORD PTR [rsp+0x20],rdi
+     549:	48 89 74 24 18       	mov    QWORD PTR [rsp+0x18],rsi
+     54e:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+     553:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+     557:	48 8b 7c 24 18       	mov    rdi,QWORD PTR [rsp+0x18]
+     55c:	e8 00 00 00 00       	call   561 <benign_counter(unsigned int, unsigned int)+0x561>	55d: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)-0x4
+     561:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+     566:	48 8d 7c 24 08       	lea    rdi,[rsp+0x8]
+     56b:	e8 00 00 00 00       	call   570 <benign_counter(unsigned int, unsigned int)+0x570>	56c: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const-0x4
+     570:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+     574:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+     579:	48 8b 74 24 10       	mov    rsi,QWORD PTR [rsp+0x10]
+     57e:	e8 00 00 00 00       	call   583 <benign_counter(unsigned int, unsigned int)+0x583>	57f: R_X86_64_PLT32	std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const-0x4
+     583:	48 83 c4 28          	add    rsp,0x28
+     587:	c3                   	ret
+     588:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+     590:	48 83 ec 28          	sub    rsp,0x28
+     594:	48 89 7c 24 20       	mov    QWORD PTR [rsp+0x20],rdi
+     599:	48 89 74 24 18       	mov    QWORD PTR [rsp+0x18],rsi
+     59e:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+     5a3:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+     5a7:	48 8b 7c 24 18       	mov    rdi,QWORD PTR [rsp+0x18]
+     5ac:	e8 00 00 00 00       	call   5b1 <benign_counter(unsigned int, unsigned int)+0x5b1>	5ad: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)-0x4
+     5b1:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+     5b6:	48 8d 7c 24 08       	lea    rdi,[rsp+0x8]
+     5bb:	e8 00 00 00 00       	call   5c0 <benign_counter(unsigned int, unsigned int)+0x5c0>	5bc: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const-0x4
+     5c0:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+     5c4:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+     5c9:	48 8b 74 24 10       	mov    rsi,QWORD PTR [rsp+0x10]
+     5ce:	e8 00 00 00 00       	call   5d3 <benign_counter(unsigned int, unsigned int)+0x5d3>	5cf: R_X86_64_PLT32	std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const-0x4
+     5d3:	48 83 c4 28          	add    rsp,0x28
+     5d7:	c3                   	ret
+     5d8:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+     5e0:	48 83 ec 28          	sub    rsp,0x28
+     5e4:	48 89 7c 24 20       	mov    QWORD PTR [rsp+0x20],rdi
+     5e9:	48 89 74 24 18       	mov    QWORD PTR [rsp+0x18],rsi
+     5ee:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+     5f3:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+     5f7:	48 8b 7c 24 18       	mov    rdi,QWORD PTR [rsp+0x18]
+     5fc:	e8 00 00 00 00       	call   601 <benign_counter(unsigned int, unsigned int)+0x601>	5fd: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)-0x4
+     601:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+     606:	48 8d 7c 24 08       	lea    rdi,[rsp+0x8]
+     60b:	e8 00 00 00 00       	call   610 <benign_counter(unsigned int, unsigned int)+0x610>	60c: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const-0x4
+     610:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+     614:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+     619:	48 8b 74 24 10       	mov    rsi,QWORD PTR [rsp+0x10]
+     61e:	e8 00 00 00 00       	call   623 <benign_counter(unsigned int, unsigned int)+0x623>	61f: R_X86_64_PLT32	std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const-0x4
+     623:	48 83 c4 28          	add    rsp,0x28
+     627:	c3                   	ret
+     628:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+
+0000000000000630 <benign_counter(unsigned int, unsigned int) [clone .resume]>:
+     630:	f3 0f 1e fa          	endbr64
+     634:	55                   	push   rbp
+     635:	48 89 e5             	mov    rbp,rsp
+     638:	48 81 ec e0 00 00 00 	sub    rsp,0xe0
+     63f:	48 89 7d 80          	mov    QWORD PTR [rbp-0x80],rdi
+     643:	48 89 f8             	mov    rax,rdi
+     646:	48 83 c0 34          	add    rax,0x34
+     64a:	48 89 45 88          	mov    QWORD PTR [rbp-0x78],rax
+     64e:	48 89 f8             	mov    rax,rdi
+     651:	48 83 c0 38          	add    rax,0x38
+     655:	48 89 45 90          	mov    QWORD PTR [rbp-0x70],rax
+     659:	48 89 f8             	mov    rax,rdi
+     65c:	48 83 c0 41          	add    rax,0x41
+     660:	48 89 45 98          	mov    QWORD PTR [rbp-0x68],rax
+     664:	48 89 f8             	mov    rax,rdi
+     667:	48 83 c0 14          	add    rax,0x14
+     66b:	48 89 45 a0          	mov    QWORD PTR [rbp-0x60],rax
+     66f:	48 89 f8             	mov    rax,rdi
+     672:	48 83 c0 3c          	add    rax,0x3c
+     676:	48 89 45 a8          	mov    QWORD PTR [rbp-0x58],rax
+     67a:	48 89 f8             	mov    rax,rdi
+     67d:	48 83 c0 42          	add    rax,0x42
+     681:	48 89 45 b0          	mov    QWORD PTR [rbp-0x50],rax
+     685:	48 89 f8             	mov    rax,rdi
+     688:	48 83 c0 43          	add    rax,0x43
+     68c:	48 89 45 b8          	mov    QWORD PTR [rbp-0x48],rax
+     690:	48 83 c7 10          	add    rdi,0x10
+     694:	48 89 7d c0          	mov    QWORD PTR [rbp-0x40],rdi
+     698:	e9 62 03 00 00       	jmp    9ff <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3cf>
+     69d:	eb 00                	jmp    69f <benign_counter(unsigned int, unsigned int) [clone .resume]+0x6f>
+     69f:	eb 00                	jmp    6a1 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x71>
+     6a1:	b0 01                	mov    al,0x1
+     6a3:	84 c0                	test   al,al
+     6a5:	75 29                	jne    6d0 <benign_counter(unsigned int, unsigned int) [clone .resume]+0xa0>
+     6a7:	eb 00                	jmp    6a9 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x79>
+     6a9:	b0 01                	mov    al,0x1
+     6ab:	84 c0                	test   al,al
+     6ad:	0f 85 41 03 00 00    	jne    9f4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c4>
+     6b3:	eb 00                	jmp    6b5 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x85>
+     6b5:	b8 02 00 00 00       	mov    eax,0x2
+     6ba:	89 85 7c ff ff ff    	mov    DWORD PTR [rbp-0x84],eax
+     6c0:	eb 00                	jmp    6c2 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x92>
+     6c2:	8b 85 7c ff ff ff    	mov    eax,DWORD PTR [rbp-0x84]
+     6c8:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     6ce:	eb 1d                	jmp    6ed <benign_counter(unsigned int, unsigned int) [clone .resume]+0xbd>
+     6d0:	48 8b 7d 98          	mov    rdi,QWORD PTR [rbp-0x68]
+     6d4:	e8 00 00 00 00       	call   6d9 <benign_counter(unsigned int, unsigned int) [clone .resume]+0xa9>	6d5: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     6d9:	31 c0                	xor    eax,eax
+     6db:	89 85 74 ff ff ff    	mov    DWORD PTR [rbp-0x8c],eax
+     6e1:	8b 85 74 ff ff ff    	mov    eax,DWORD PTR [rbp-0x8c]
+     6e7:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     6ed:	8b 85 78 ff ff ff    	mov    eax,DWORD PTR [rbp-0x88]
+     6f3:	83 f8 00             	cmp    eax,0x0
+     6f6:	89 85 70 ff ff ff    	mov    DWORD PTR [rbp-0x90],eax
+     6fc:	74 11                	je     70f <benign_counter(unsigned int, unsigned int) [clone .resume]+0xdf>
+     6fe:	8b 85 70 ff ff ff    	mov    eax,DWORD PTR [rbp-0x90]
+     704:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     70a:	e9 b1 02 00 00       	jmp    9c0 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x390>
+     70f:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     713:	31 f6                	xor    esi,esi
+     715:	ba 20 00 00 00       	mov    edx,0x20
+     71a:	e8 00 00 00 00       	call   71f <benign_counter(unsigned int, unsigned int) [clone .resume]+0xef>	71b: R_X86_64_PLT32	memset-0x4
+     71f:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [rbp-0x4],0x0
+     726:	48 8b 4d a0          	mov    rcx,QWORD PTR [rbp-0x60]
+     72a:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     72d:	48 89 4d c8          	mov    QWORD PTR [rbp-0x38],rcx
+     731:	48 83 f8 08          	cmp    rax,0x8
+     735:	72 02                	jb     739 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x109>
+     737:	eb 30                	jmp    769 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x139>
+     739:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     73d:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+     741:	8b 00                	mov    eax,DWORD PTR [rax]
+     743:	03 45 fc             	add    eax,DWORD PTR [rbp-0x4]
+     746:	89 85 68 ff ff ff    	mov    DWORD PTR [rbp-0x98],eax
+     74c:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     74f:	89 c6                	mov    esi,eax
+     751:	e8 00 00 00 00       	call   756 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x126>	752: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     756:	8b 8d 68 ff ff ff    	mov    ecx,DWORD PTR [rbp-0x98]
+     75c:	89 08                	mov    DWORD PTR [rax],ecx
+     75e:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     761:	83 c0 01             	add    eax,0x1
+     764:	89 45 fc             	mov    DWORD PTR [rbp-0x4],eax
+     767:	eb bd                	jmp    726 <benign_counter(unsigned int, unsigned int) [clone .resume]+0xf6>
+     769:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     76d:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+     773:	48 8b 4d 88          	mov    rcx,QWORD PTR [rbp-0x78]
+     777:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     77b:	8b 00                	mov    eax,DWORD PTR [rax]
+     77d:	3b 01                	cmp    eax,DWORD PTR [rcx]
+     77f:	72 1e                	jb     79f <benign_counter(unsigned int, unsigned int) [clone .resume]+0x16f>
+     781:	b8 07 00 00 00       	mov    eax,0x7
+     786:	89 85 64 ff ff ff    	mov    DWORD PTR [rbp-0x9c],eax
+     78c:	eb 00                	jmp    78e <benign_counter(unsigned int, unsigned int) [clone .resume]+0x15e>
+     78e:	8b 85 64 ff ff ff    	mov    eax,DWORD PTR [rbp-0x9c]
+     794:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+     79a:	e9 0e 01 00 00       	jmp    8ad <benign_counter(unsigned int, unsigned int) [clone .resume]+0x27d>
+     79f:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     7a3:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     7a7:	8b 00                	mov    eax,DWORD PTR [rax]
+     7a9:	89 c6                	mov    esi,eax
+     7ab:	48 89 7d d0          	mov    QWORD PTR [rbp-0x30],rdi
+     7af:	48 83 e6 07          	and    rsi,0x7
+     7b3:	e8 00 00 00 00       	call   7b8 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x188>	7b4: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     7b8:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     7bc:	8b 30                	mov    esi,DWORD PTR [rax]
+     7be:	e8 00 00 00 00       	call   7c3 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x193>	7bf: R_X86_64_PLT32	Counter::promise_type::yield_value(unsigned int)-0x4
+     7c3:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     7c7:	e8 00 00 00 00       	call   7cc <benign_counter(unsigned int, unsigned int) [clone .resume]+0x19c>	7c8: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     7cc:	a8 01                	test   al,0x1
+     7ce:	75 6c                	jne    83c <benign_counter(unsigned int, unsigned int) [clone .resume]+0x20c>
+     7d0:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     7d4:	c6 40 40 01          	mov    BYTE PTR [rax+0x40],0x1
+     7d8:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+     7dc:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     7e0:	e8 ab fd ff ff       	call   590 <benign_counter(unsigned int, unsigned int)+0x590>
+     7e5:	b0 ff                	mov    al,0xff
+     7e7:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+     7ed:	eb 0a                	jmp    7f9 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1c9>
+     7ef:	31 c0                	xor    eax,eax
+     7f1:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+     7f7:	eb 00                	jmp    7f9 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1c9>
+     7f9:	8a 85 5f ff ff ff    	mov    al,BYTE PTR [rbp-0xa1]
+     7ff:	88 85 5e ff ff ff    	mov    BYTE PTR [rbp-0xa2],al
+     805:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+     80b:	84 c0                	test   al,al
+     80d:	74 2d                	je     83c <benign_counter(unsigned int, unsigned int) [clone .resume]+0x20c>
+     80f:	eb 00                	jmp    811 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1e1>
+     811:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+     817:	2c 01                	sub    al,0x1
+     819:	0f 85 d5 01 00 00    	jne    9f4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c4>
+     81f:	eb 00                	jmp    821 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1f1>
+     821:	b8 02 00 00 00       	mov    eax,0x2
+     826:	89 85 58 ff ff ff    	mov    DWORD PTR [rbp-0xa8],eax
+     82c:	eb 00                	jmp    82e <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1fe>
+     82e:	8b 85 58 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa8]
+     834:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+     83a:	eb 1d                	jmp    859 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x229>
+     83c:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     840:	e8 00 00 00 00       	call   845 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x215>	841: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     845:	31 c0                	xor    eax,eax
+     847:	89 85 50 ff ff ff    	mov    DWORD PTR [rbp-0xb0],eax
+     84d:	8b 85 50 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb0]
+     853:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+     859:	8b 85 54 ff ff ff    	mov    eax,DWORD PTR [rbp-0xac]
+     85f:	83 f8 00             	cmp    eax,0x0
+     862:	89 85 4c ff ff ff    	mov    DWORD PTR [rbp-0xb4],eax
+     868:	74 0e                	je     878 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x248>
+     86a:	8b 85 4c ff ff ff    	mov    eax,DWORD PTR [rbp-0xb4]
+     870:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+     876:	eb 35                	jmp    8ad <benign_counter(unsigned int, unsigned int) [clone .resume]+0x27d>
+     878:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     87c:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     880:	48 89 7d d8          	mov    QWORD PTR [rbp-0x28],rdi
+     884:	8b 00                	mov    eax,DWORD PTR [rax]
+     886:	89 c6                	mov    esi,eax
+     888:	48 89 7d e0          	mov    QWORD PTR [rbp-0x20],rdi
+     88c:	48 83 e6 07          	and    rsi,0x7
+     890:	e8 00 00 00 00       	call   895 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x265>	891: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     895:	8b 08                	mov    ecx,DWORD PTR [rax]
+     897:	48 83 c1 08          	add    rcx,0x8
+     89b:	89 08                	mov    DWORD PTR [rax],ecx
+     89d:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     8a1:	8b 08                	mov    ecx,DWORD PTR [rax]
+     8a3:	83 c1 01             	add    ecx,0x1
+     8a6:	89 08                	mov    DWORD PTR [rax],ecx
+     8a8:	e9 c6 fe ff ff       	jmp    773 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x143>
+     8ad:	8b 85 60 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa0]
+     8b3:	83 f8 07             	cmp    eax,0x7
+     8b6:	89 85 48 ff ff ff    	mov    DWORD PTR [rbp-0xb8],eax
+     8bc:	74 0e                	je     8cc <benign_counter(unsigned int, unsigned int) [clone .resume]+0x29c>
+     8be:	8b 85 48 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb8]
+     8c4:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+     8ca:	eb 16                	jmp    8e2 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2b2>
+     8cc:	31 c0                	xor    eax,eax
+     8ce:	89 85 40 ff ff ff    	mov    DWORD PTR [rbp-0xc0],eax
+     8d4:	eb 00                	jmp    8d6 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2a6>
+     8d6:	8b 85 40 ff ff ff    	mov    eax,DWORD PTR [rbp-0xc0]
+     8dc:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+     8e2:	8b 85 44 ff ff ff    	mov    eax,DWORD PTR [rbp-0xbc]
+     8e8:	83 f8 00             	cmp    eax,0x0
+     8eb:	89 85 3c ff ff ff    	mov    DWORD PTR [rbp-0xc4],eax
+     8f1:	74 11                	je     904 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2d4>
+     8f3:	8b 85 3c ff ff ff    	mov    eax,DWORD PTR [rbp-0xc4]
+     8f9:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     8ff:	e9 bc 00 00 00       	jmp    9c0 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x390>
+     904:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     908:	e8 00 00 00 00       	call   90d <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2dd>	909: R_X86_64_PLT32	Counter::promise_type::return_void()-0x4
+     90d:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     911:	e8 00 00 00 00       	call   916 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2e6>	912: R_X86_64_PLT32	Counter::promise_type::final_suspend()-0x4
+     916:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     91a:	e8 00 00 00 00       	call   91f <benign_counter(unsigned int, unsigned int) [clone .resume]+0x2ef>	91b: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     91f:	a8 01                	test   al,0x1
+     921:	75 4b                	jne    96e <benign_counter(unsigned int, unsigned int) [clone .resume]+0x33e>
+     923:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     927:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+     92e:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+     932:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     936:	e8 a5 fc ff ff       	call   5e0 <benign_counter(unsigned int, unsigned int)+0x5e0>
+     93b:	eb 00                	jmp    93d <benign_counter(unsigned int, unsigned int) [clone .resume]+0x30d>
+     93d:	eb 00                	jmp    93f <benign_counter(unsigned int, unsigned int) [clone .resume]+0x30f>
+     93f:	31 c0                	xor    eax,eax
+     941:	84 c0                	test   al,al
+     943:	75 29                	jne    96e <benign_counter(unsigned int, unsigned int) [clone .resume]+0x33e>
+     945:	eb 00                	jmp    947 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x317>
+     947:	b0 01                	mov    al,0x1
+     949:	84 c0                	test   al,al
+     94b:	0f 85 a3 00 00 00    	jne    9f4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c4>
+     951:	eb 00                	jmp    953 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x323>
+     953:	b8 02 00 00 00       	mov    eax,0x2
+     958:	89 85 38 ff ff ff    	mov    DWORD PTR [rbp-0xc8],eax
+     95e:	eb 00                	jmp    960 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x330>
+     960:	8b 85 38 ff ff ff    	mov    eax,DWORD PTR [rbp-0xc8]
+     966:	89 85 34 ff ff ff    	mov    DWORD PTR [rbp-0xcc],eax
+     96c:	eb 1d                	jmp    98b <benign_counter(unsigned int, unsigned int) [clone .resume]+0x35b>
+     96e:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     972:	e8 00 00 00 00       	call   977 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x347>	973: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     977:	31 c0                	xor    eax,eax
+     979:	89 85 30 ff ff ff    	mov    DWORD PTR [rbp-0xd0],eax
+     97f:	8b 85 30 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd0]
+     985:	89 85 34 ff ff ff    	mov    DWORD PTR [rbp-0xcc],eax
+     98b:	8b 85 34 ff ff ff    	mov    eax,DWORD PTR [rbp-0xcc]
+     991:	83 f8 00             	cmp    eax,0x0
+     994:	89 85 2c ff ff ff    	mov    DWORD PTR [rbp-0xd4],eax
+     99a:	74 0e                	je     9aa <benign_counter(unsigned int, unsigned int) [clone .resume]+0x37a>
+     99c:	8b 85 2c ff ff ff    	mov    eax,DWORD PTR [rbp-0xd4]
+     9a2:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     9a8:	eb 16                	jmp    9c0 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x390>
+     9aa:	31 c0                	xor    eax,eax
+     9ac:	89 85 28 ff ff ff    	mov    DWORD PTR [rbp-0xd8],eax
+     9b2:	eb 00                	jmp    9b4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x384>
+     9b4:	8b 85 28 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd8]
+     9ba:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     9c0:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     9c4:	8b 8d 6c ff ff ff    	mov    ecx,DWORD PTR [rbp-0x94]
+     9ca:	89 8d 24 ff ff ff    	mov    DWORD PTR [rbp-0xdc],ecx
+     9d0:	48 83 f8 00          	cmp    rax,0x0
+     9d4:	74 0e                	je     9e4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3b4>
+     9d6:	48 8b 7d 80          	mov    rdi,QWORD PTR [rbp-0x80]
+     9da:	be 48 00 00 00       	mov    esi,0x48
+     9df:	e8 00 00 00 00       	call   9e4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3b4>	9e0: R_X86_64_PLT32	Counter::promise_type::operator delete(void*, unsigned long)-0x4
+     9e4:	8b 85 24 ff ff ff    	mov    eax,DWORD PTR [rbp-0xdc]
+     9ea:	85 c0                	test   eax,eax
+     9ec:	74 04                	je     9f2 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c2>
+     9ee:	eb 00                	jmp    9f0 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c0>
+     9f0:	eb 02                	jmp    9f4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c4>
+     9f2:	eb 00                	jmp    9f4 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c4>
+     9f4:	eb 00                	jmp    9f6 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3c6>
+     9f6:	48 81 c4 e0 00 00 00 	add    rsp,0xe0
+     9fd:	5d                   	pop    rbp
+     9fe:	c3                   	ret
+     9ff:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     a03:	8a 40 40             	mov    al,BYTE PTR [rax+0x40]
+     a06:	84 c0                	test   al,al
+     a08:	0f 84 8f fc ff ff    	je     69d <benign_counter(unsigned int, unsigned int) [clone .resume]+0x6d>
+     a0e:	eb 00                	jmp    a10 <benign_counter(unsigned int, unsigned int) [clone .resume]+0x3e0>
+     a10:	e9 da fd ff ff       	jmp    7ef <benign_counter(unsigned int, unsigned int) [clone .resume]+0x1bf>
+     a15:	66 66 2e 0f 1f 84 00 00 00 00 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+
+0000000000000a20 <benign_counter(unsigned int, unsigned int) [clone .destroy]>:
+     a20:	f3 0f 1e fa          	endbr64
+     a24:	55                   	push   rbp
+     a25:	48 89 e5             	mov    rbp,rsp
+     a28:	48 81 ec f0 00 00 00 	sub    rsp,0xf0
+     a2f:	48 89 7d 80          	mov    QWORD PTR [rbp-0x80],rdi
+     a33:	48 89 f8             	mov    rax,rdi
+     a36:	48 83 c0 34          	add    rax,0x34
+     a3a:	48 89 45 88          	mov    QWORD PTR [rbp-0x78],rax
+     a3e:	48 89 f8             	mov    rax,rdi
+     a41:	48 83 c0 38          	add    rax,0x38
+     a45:	48 89 45 90          	mov    QWORD PTR [rbp-0x70],rax
+     a49:	48 89 f8             	mov    rax,rdi
+     a4c:	48 83 c0 41          	add    rax,0x41
+     a50:	48 89 45 98          	mov    QWORD PTR [rbp-0x68],rax
+     a54:	48 89 f8             	mov    rax,rdi
+     a57:	48 83 c0 14          	add    rax,0x14
+     a5b:	48 89 45 a0          	mov    QWORD PTR [rbp-0x60],rax
+     a5f:	48 89 f8             	mov    rax,rdi
+     a62:	48 83 c0 3c          	add    rax,0x3c
+     a66:	48 89 45 a8          	mov    QWORD PTR [rbp-0x58],rax
+     a6a:	48 89 f8             	mov    rax,rdi
+     a6d:	48 83 c0 42          	add    rax,0x42
+     a71:	48 89 45 b0          	mov    QWORD PTR [rbp-0x50],rax
+     a75:	48 89 f8             	mov    rax,rdi
+     a78:	48 83 c0 43          	add    rax,0x43
+     a7c:	48 89 45 b8          	mov    QWORD PTR [rbp-0x48],rax
+     a80:	48 83 c7 10          	add    rdi,0x10
+     a84:	48 89 7d c0          	mov    QWORD PTR [rbp-0x40],rdi
+     a88:	e9 86 03 00 00       	jmp    e13 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3f3>
+     a8d:	eb 00                	jmp    a8f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x6f>
+     a8f:	eb 00                	jmp    a91 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x71>
+     a91:	31 c0                	xor    eax,eax
+     a93:	84 c0                	test   al,al
+     a95:	75 29                	jne    ac0 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xa0>
+     a97:	eb 00                	jmp    a99 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x79>
+     a99:	31 c0                	xor    eax,eax
+     a9b:	84 c0                	test   al,al
+     a9d:	0f 85 65 03 00 00    	jne    e08 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e8>
+     aa3:	eb 00                	jmp    aa5 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x85>
+     aa5:	b8 02 00 00 00       	mov    eax,0x2
+     aaa:	89 85 7c ff ff ff    	mov    DWORD PTR [rbp-0x84],eax
+     ab0:	eb 00                	jmp    ab2 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x92>
+     ab2:	8b 85 7c ff ff ff    	mov    eax,DWORD PTR [rbp-0x84]
+     ab8:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     abe:	eb 1d                	jmp    add <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xbd>
+     ac0:	48 8b 7d 98          	mov    rdi,QWORD PTR [rbp-0x68]
+     ac4:	e8 00 00 00 00       	call   ac9 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xa9>	ac5: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     ac9:	31 c0                	xor    eax,eax
+     acb:	89 85 74 ff ff ff    	mov    DWORD PTR [rbp-0x8c],eax
+     ad1:	8b 85 74 ff ff ff    	mov    eax,DWORD PTR [rbp-0x8c]
+     ad7:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     add:	8b 85 78 ff ff ff    	mov    eax,DWORD PTR [rbp-0x88]
+     ae3:	83 f8 00             	cmp    eax,0x0
+     ae6:	89 85 70 ff ff ff    	mov    DWORD PTR [rbp-0x90],eax
+     aec:	74 11                	je     aff <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xdf>
+     aee:	8b 85 70 ff ff ff    	mov    eax,DWORD PTR [rbp-0x90]
+     af4:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     afa:	e9 d5 02 00 00       	jmp    dd4 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3b4>
+     aff:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     b03:	31 f6                	xor    esi,esi
+     b05:	ba 20 00 00 00       	mov    edx,0x20
+     b0a:	e8 00 00 00 00       	call   b0f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xef>	b0b: R_X86_64_PLT32	memset-0x4
+     b0f:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [rbp-0x4],0x0
+     b16:	48 8b 4d a0          	mov    rcx,QWORD PTR [rbp-0x60]
+     b1a:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     b1d:	48 89 4d c8          	mov    QWORD PTR [rbp-0x38],rcx
+     b21:	48 83 f8 08          	cmp    rax,0x8
+     b25:	72 02                	jb     b29 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x109>
+     b27:	eb 30                	jmp    b59 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x139>
+     b29:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     b2d:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+     b31:	8b 00                	mov    eax,DWORD PTR [rax]
+     b33:	03 45 fc             	add    eax,DWORD PTR [rbp-0x4]
+     b36:	89 85 68 ff ff ff    	mov    DWORD PTR [rbp-0x98],eax
+     b3c:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     b3f:	89 c6                	mov    esi,eax
+     b41:	e8 00 00 00 00       	call   b46 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x126>	b42: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     b46:	8b 8d 68 ff ff ff    	mov    ecx,DWORD PTR [rbp-0x98]
+     b4c:	89 08                	mov    DWORD PTR [rax],ecx
+     b4e:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     b51:	83 c0 01             	add    eax,0x1
+     b54:	89 45 fc             	mov    DWORD PTR [rbp-0x4],eax
+     b57:	eb bd                	jmp    b16 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0xf6>
+     b59:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     b5d:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+     b63:	48 8b 4d 88          	mov    rcx,QWORD PTR [rbp-0x78]
+     b67:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     b6b:	8b 00                	mov    eax,DWORD PTR [rax]
+     b6d:	3b 01                	cmp    eax,DWORD PTR [rcx]
+     b6f:	72 1e                	jb     b8f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x16f>
+     b71:	b8 07 00 00 00       	mov    eax,0x7
+     b76:	89 85 64 ff ff ff    	mov    DWORD PTR [rbp-0x9c],eax
+     b7c:	eb 00                	jmp    b7e <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x15e>
+     b7e:	8b 85 64 ff ff ff    	mov    eax,DWORD PTR [rbp-0x9c]
+     b84:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+     b8a:	e9 0e 01 00 00       	jmp    c9d <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x27d>
+     b8f:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     b93:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     b97:	8b 00                	mov    eax,DWORD PTR [rax]
+     b99:	89 c6                	mov    esi,eax
+     b9b:	48 89 7d d0          	mov    QWORD PTR [rbp-0x30],rdi
+     b9f:	48 83 e6 07          	and    rsi,0x7
+     ba3:	e8 00 00 00 00       	call   ba8 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x188>	ba4: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     ba8:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     bac:	8b 30                	mov    esi,DWORD PTR [rax]
+     bae:	e8 00 00 00 00       	call   bb3 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x193>	baf: R_X86_64_PLT32	Counter::promise_type::yield_value(unsigned int)-0x4
+     bb3:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     bb7:	e8 00 00 00 00       	call   bbc <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x19c>	bb8: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     bbc:	a8 01                	test   al,0x1
+     bbe:	75 6c                	jne    c2c <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x20c>
+     bc0:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     bc4:	c6 40 40 01          	mov    BYTE PTR [rax+0x40],0x1
+     bc8:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+     bcc:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     bd0:	e8 bb f9 ff ff       	call   590 <benign_counter(unsigned int, unsigned int)+0x590>
+     bd5:	b0 ff                	mov    al,0xff
+     bd7:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+     bdd:	eb 0a                	jmp    be9 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1c9>
+     bdf:	b0 01                	mov    al,0x1
+     be1:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+     be7:	eb 00                	jmp    be9 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1c9>
+     be9:	8a 85 5f ff ff ff    	mov    al,BYTE PTR [rbp-0xa1]
+     bef:	88 85 5e ff ff ff    	mov    BYTE PTR [rbp-0xa2],al
+     bf5:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+     bfb:	84 c0                	test   al,al
+     bfd:	74 2d                	je     c2c <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x20c>
+     bff:	eb 00                	jmp    c01 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1e1>
+     c01:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+     c07:	2c 01                	sub    al,0x1
+     c09:	0f 85 f9 01 00 00    	jne    e08 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e8>
+     c0f:	eb 00                	jmp    c11 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1f1>
+     c11:	b8 02 00 00 00       	mov    eax,0x2
+     c16:	89 85 58 ff ff ff    	mov    DWORD PTR [rbp-0xa8],eax
+     c1c:	eb 00                	jmp    c1e <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1fe>
+     c1e:	8b 85 58 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa8]
+     c24:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+     c2a:	eb 1d                	jmp    c49 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x229>
+     c2c:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     c30:	e8 00 00 00 00       	call   c35 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x215>	c31: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     c35:	31 c0                	xor    eax,eax
+     c37:	89 85 50 ff ff ff    	mov    DWORD PTR [rbp-0xb0],eax
+     c3d:	8b 85 50 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb0]
+     c43:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+     c49:	8b 85 54 ff ff ff    	mov    eax,DWORD PTR [rbp-0xac]
+     c4f:	83 f8 00             	cmp    eax,0x0
+     c52:	89 85 4c ff ff ff    	mov    DWORD PTR [rbp-0xb4],eax
+     c58:	74 0e                	je     c68 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x248>
+     c5a:	8b 85 4c ff ff ff    	mov    eax,DWORD PTR [rbp-0xb4]
+     c60:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+     c66:	eb 35                	jmp    c9d <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x27d>
+     c68:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     c6c:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     c70:	48 89 7d d8          	mov    QWORD PTR [rbp-0x28],rdi
+     c74:	8b 00                	mov    eax,DWORD PTR [rax]
+     c76:	89 c6                	mov    esi,eax
+     c78:	48 89 7d e0          	mov    QWORD PTR [rbp-0x20],rdi
+     c7c:	48 83 e6 07          	and    rsi,0x7
+     c80:	e8 00 00 00 00       	call   c85 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x265>	c81: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     c85:	8b 08                	mov    ecx,DWORD PTR [rax]
+     c87:	48 83 c1 08          	add    rcx,0x8
+     c8b:	89 08                	mov    DWORD PTR [rax],ecx
+     c8d:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     c91:	8b 08                	mov    ecx,DWORD PTR [rax]
+     c93:	83 c1 01             	add    ecx,0x1
+     c96:	89 08                	mov    DWORD PTR [rax],ecx
+     c98:	e9 c6 fe ff ff       	jmp    b63 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x143>
+     c9d:	8b 85 60 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa0]
+     ca3:	83 f8 07             	cmp    eax,0x7
+     ca6:	89 85 48 ff ff ff    	mov    DWORD PTR [rbp-0xb8],eax
+     cac:	74 0e                	je     cbc <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x29c>
+     cae:	8b 85 48 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb8]
+     cb4:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+     cba:	eb 16                	jmp    cd2 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2b2>
+     cbc:	31 c0                	xor    eax,eax
+     cbe:	89 85 40 ff ff ff    	mov    DWORD PTR [rbp-0xc0],eax
+     cc4:	eb 00                	jmp    cc6 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2a6>
+     cc6:	8b 85 40 ff ff ff    	mov    eax,DWORD PTR [rbp-0xc0]
+     ccc:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+     cd2:	8b 85 44 ff ff ff    	mov    eax,DWORD PTR [rbp-0xbc]
+     cd8:	83 f8 00             	cmp    eax,0x0
+     cdb:	89 85 3c ff ff ff    	mov    DWORD PTR [rbp-0xc4],eax
+     ce1:	74 11                	je     cf4 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2d4>
+     ce3:	8b 85 3c ff ff ff    	mov    eax,DWORD PTR [rbp-0xc4]
+     ce9:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     cef:	e9 e0 00 00 00       	jmp    dd4 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3b4>
+     cf4:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     cf8:	e8 00 00 00 00       	call   cfd <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2dd>	cf9: R_X86_64_PLT32	Counter::promise_type::return_void()-0x4
+     cfd:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     d01:	e8 00 00 00 00       	call   d06 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2e6>	d02: R_X86_64_PLT32	Counter::promise_type::final_suspend()-0x4
+     d06:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     d0a:	e8 00 00 00 00       	call   d0f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x2ef>	d0b: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     d0f:	a8 01                	test   al,0x1
+     d11:	75 6f                	jne    d82 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x362>
+     d13:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     d17:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+     d1e:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+     d22:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     d26:	e8 b5 f8 ff ff       	call   5e0 <benign_counter(unsigned int, unsigned int)+0x5e0>
+     d2b:	b0 ff                	mov    al,0xff
+     d2d:	88 85 3b ff ff ff    	mov    BYTE PTR [rbp-0xc5],al
+     d33:	eb 0a                	jmp    d3f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x31f>
+     d35:	b0 01                	mov    al,0x1
+     d37:	88 85 3b ff ff ff    	mov    BYTE PTR [rbp-0xc5],al
+     d3d:	eb 00                	jmp    d3f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x31f>
+     d3f:	8a 85 3b ff ff ff    	mov    al,BYTE PTR [rbp-0xc5]
+     d45:	88 85 3a ff ff ff    	mov    BYTE PTR [rbp-0xc6],al
+     d4b:	8a 85 3a ff ff ff    	mov    al,BYTE PTR [rbp-0xc6]
+     d51:	84 c0                	test   al,al
+     d53:	74 2d                	je     d82 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x362>
+     d55:	eb 00                	jmp    d57 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x337>
+     d57:	8a 85 3a ff ff ff    	mov    al,BYTE PTR [rbp-0xc6]
+     d5d:	2c 01                	sub    al,0x1
+     d5f:	0f 85 a3 00 00 00    	jne    e08 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e8>
+     d65:	eb 00                	jmp    d67 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x347>
+     d67:	b8 02 00 00 00       	mov    eax,0x2
+     d6c:	89 85 34 ff ff ff    	mov    DWORD PTR [rbp-0xcc],eax
+     d72:	eb 00                	jmp    d74 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x354>
+     d74:	8b 85 34 ff ff ff    	mov    eax,DWORD PTR [rbp-0xcc]
+     d7a:	89 85 30 ff ff ff    	mov    DWORD PTR [rbp-0xd0],eax
+     d80:	eb 1d                	jmp    d9f <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x37f>
+     d82:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+     d86:	e8 00 00 00 00       	call   d8b <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x36b>	d87: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     d8b:	31 c0                	xor    eax,eax
+     d8d:	89 85 2c ff ff ff    	mov    DWORD PTR [rbp-0xd4],eax
+     d93:	8b 85 2c ff ff ff    	mov    eax,DWORD PTR [rbp-0xd4]
+     d99:	89 85 30 ff ff ff    	mov    DWORD PTR [rbp-0xd0],eax
+     d9f:	8b 85 30 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd0]
+     da5:	83 f8 00             	cmp    eax,0x0
+     da8:	89 85 28 ff ff ff    	mov    DWORD PTR [rbp-0xd8],eax
+     dae:	74 0e                	je     dbe <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x39e>
+     db0:	8b 85 28 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd8]
+     db6:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     dbc:	eb 16                	jmp    dd4 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3b4>
+     dbe:	31 c0                	xor    eax,eax
+     dc0:	89 85 24 ff ff ff    	mov    DWORD PTR [rbp-0xdc],eax
+     dc6:	eb 00                	jmp    dc8 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3a8>
+     dc8:	8b 85 24 ff ff ff    	mov    eax,DWORD PTR [rbp-0xdc]
+     dce:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     dd4:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     dd8:	8b 8d 6c ff ff ff    	mov    ecx,DWORD PTR [rbp-0x94]
+     dde:	89 8d 20 ff ff ff    	mov    DWORD PTR [rbp-0xe0],ecx
+     de4:	48 83 f8 00          	cmp    rax,0x0
+     de8:	74 0e                	je     df8 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3d8>
+     dea:	48 8b 7d 80          	mov    rdi,QWORD PTR [rbp-0x80]
+     dee:	be 48 00 00 00       	mov    esi,0x48
+     df3:	e8 00 00 00 00       	call   df8 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3d8>	df4: R_X86_64_PLT32	Counter::promise_type::operator delete(void*, unsigned long)-0x4
+     df8:	8b 85 20 ff ff ff    	mov    eax,DWORD PTR [rbp-0xe0]
+     dfe:	85 c0                	test   eax,eax
+     e00:	74 04                	je     e06 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e6>
+     e02:	eb 00                	jmp    e04 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e4>
+     e04:	eb 02                	jmp    e08 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e8>
+     e06:	eb 00                	jmp    e08 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3e8>
+     e08:	eb 00                	jmp    e0a <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x3ea>
+     e0a:	48 81 c4 f0 00 00 00 	add    rsp,0xf0
+     e11:	5d                   	pop    rbp
+     e12:	c3                   	ret
+     e13:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     e17:	8a 48 40             	mov    cl,BYTE PTR [rax+0x40]
+     e1a:	88 8d 1f ff ff ff    	mov    BYTE PTR [rbp-0xe1],cl
+     e20:	48 83 38 00          	cmp    QWORD PTR [rax],0x0
+     e24:	0f 84 0b ff ff ff    	je     d35 <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x315>
+     e2a:	8a 85 1f ff ff ff    	mov    al,BYTE PTR [rbp-0xe1]
+     e30:	a8 03                	test   al,0x3
+     e32:	0f 84 55 fc ff ff    	je     a8d <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x6d>
+     e38:	eb 00                	jmp    e3a <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x41a>
+     e3a:	e9 a0 fd ff ff       	jmp    bdf <benign_counter(unsigned int, unsigned int) [clone .destroy]+0x1bf>
+     e3f:	90                   	nop
+
+0000000000000e40 <benign_counter(unsigned int, unsigned int) [clone .cleanup]>:
+     e40:	f3 0f 1e fa          	endbr64
+     e44:	55                   	push   rbp
+     e45:	48 89 e5             	mov    rbp,rsp
+     e48:	48 81 ec f0 00 00 00 	sub    rsp,0xf0
+     e4f:	48 89 7d 80          	mov    QWORD PTR [rbp-0x80],rdi
+     e53:	48 89 f8             	mov    rax,rdi
+     e56:	48 83 c0 34          	add    rax,0x34
+     e5a:	48 89 45 88          	mov    QWORD PTR [rbp-0x78],rax
+     e5e:	48 89 f8             	mov    rax,rdi
+     e61:	48 83 c0 38          	add    rax,0x38
+     e65:	48 89 45 90          	mov    QWORD PTR [rbp-0x70],rax
+     e69:	48 89 f8             	mov    rax,rdi
+     e6c:	48 83 c0 41          	add    rax,0x41
+     e70:	48 89 45 98          	mov    QWORD PTR [rbp-0x68],rax
+     e74:	48 89 f8             	mov    rax,rdi
+     e77:	48 83 c0 14          	add    rax,0x14
+     e7b:	48 89 45 a0          	mov    QWORD PTR [rbp-0x60],rax
+     e7f:	48 89 f8             	mov    rax,rdi
+     e82:	48 83 c0 3c          	add    rax,0x3c
+     e86:	48 89 45 a8          	mov    QWORD PTR [rbp-0x58],rax
+     e8a:	48 89 f8             	mov    rax,rdi
+     e8d:	48 83 c0 42          	add    rax,0x42
+     e91:	48 89 45 b0          	mov    QWORD PTR [rbp-0x50],rax
+     e95:	48 89 f8             	mov    rax,rdi
+     e98:	48 83 c0 43          	add    rax,0x43
+     e9c:	48 89 45 b8          	mov    QWORD PTR [rbp-0x48],rax
+     ea0:	48 83 c7 10          	add    rdi,0x10
+     ea4:	48 89 7d c0          	mov    QWORD PTR [rbp-0x40],rdi
+     ea8:	e9 7e 03 00 00       	jmp    122b <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3eb>
+     ead:	eb 00                	jmp    eaf <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x6f>
+     eaf:	eb 00                	jmp    eb1 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x71>
+     eb1:	31 c0                	xor    eax,eax
+     eb3:	84 c0                	test   al,al
+     eb5:	75 29                	jne    ee0 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xa0>
+     eb7:	eb 00                	jmp    eb9 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x79>
+     eb9:	31 c0                	xor    eax,eax
+     ebb:	84 c0                	test   al,al
+     ebd:	0f 85 5d 03 00 00    	jne    1220 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e0>
+     ec3:	eb 00                	jmp    ec5 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x85>
+     ec5:	b8 02 00 00 00       	mov    eax,0x2
+     eca:	89 85 7c ff ff ff    	mov    DWORD PTR [rbp-0x84],eax
+     ed0:	eb 00                	jmp    ed2 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x92>
+     ed2:	8b 85 7c ff ff ff    	mov    eax,DWORD PTR [rbp-0x84]
+     ed8:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     ede:	eb 1d                	jmp    efd <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xbd>
+     ee0:	48 8b 7d 98          	mov    rdi,QWORD PTR [rbp-0x68]
+     ee4:	e8 00 00 00 00       	call   ee9 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xa9>	ee5: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+     ee9:	31 c0                	xor    eax,eax
+     eeb:	89 85 74 ff ff ff    	mov    DWORD PTR [rbp-0x8c],eax
+     ef1:	8b 85 74 ff ff ff    	mov    eax,DWORD PTR [rbp-0x8c]
+     ef7:	89 85 78 ff ff ff    	mov    DWORD PTR [rbp-0x88],eax
+     efd:	8b 85 78 ff ff ff    	mov    eax,DWORD PTR [rbp-0x88]
+     f03:	83 f8 00             	cmp    eax,0x0
+     f06:	89 85 70 ff ff ff    	mov    DWORD PTR [rbp-0x90],eax
+     f0c:	74 11                	je     f1f <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xdf>
+     f0e:	8b 85 70 ff ff ff    	mov    eax,DWORD PTR [rbp-0x90]
+     f14:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+     f1a:	e9 d5 02 00 00       	jmp    11f4 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3b4>
+     f1f:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     f23:	31 f6                	xor    esi,esi
+     f25:	ba 20 00 00 00       	mov    edx,0x20
+     f2a:	e8 00 00 00 00       	call   f2f <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xef>	f2b: R_X86_64_PLT32	memset-0x4
+     f2f:	c7 45 fc 00 00 00 00 	mov    DWORD PTR [rbp-0x4],0x0
+     f36:	48 8b 4d a0          	mov    rcx,QWORD PTR [rbp-0x60]
+     f3a:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     f3d:	48 89 4d c8          	mov    QWORD PTR [rbp-0x38],rcx
+     f41:	48 83 f8 08          	cmp    rax,0x8
+     f45:	72 02                	jb     f49 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x109>
+     f47:	eb 30                	jmp    f79 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x139>
+     f49:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     f4d:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+     f51:	8b 00                	mov    eax,DWORD PTR [rax]
+     f53:	03 45 fc             	add    eax,DWORD PTR [rbp-0x4]
+     f56:	89 85 68 ff ff ff    	mov    DWORD PTR [rbp-0x98],eax
+     f5c:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     f5f:	89 c6                	mov    esi,eax
+     f61:	e8 00 00 00 00       	call   f66 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x126>	f62: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     f66:	8b 8d 68 ff ff ff    	mov    ecx,DWORD PTR [rbp-0x98]
+     f6c:	89 08                	mov    DWORD PTR [rax],ecx
+     f6e:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     f71:	83 c0 01             	add    eax,0x1
+     f74:	89 45 fc             	mov    DWORD PTR [rbp-0x4],eax
+     f77:	eb bd                	jmp    f36 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0xf6>
+     f79:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     f7d:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+     f83:	48 8b 4d 88          	mov    rcx,QWORD PTR [rbp-0x78]
+     f87:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     f8b:	8b 00                	mov    eax,DWORD PTR [rax]
+     f8d:	3b 01                	cmp    eax,DWORD PTR [rcx]
+     f8f:	72 1e                	jb     faf <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x16f>
+     f91:	b8 07 00 00 00       	mov    eax,0x7
+     f96:	89 85 64 ff ff ff    	mov    DWORD PTR [rbp-0x9c],eax
+     f9c:	eb 00                	jmp    f9e <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x15e>
+     f9e:	8b 85 64 ff ff ff    	mov    eax,DWORD PTR [rbp-0x9c]
+     fa4:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+     faa:	e9 0e 01 00 00       	jmp    10bd <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x27d>
+     faf:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+     fb3:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+     fb7:	8b 00                	mov    eax,DWORD PTR [rax]
+     fb9:	89 c6                	mov    esi,eax
+     fbb:	48 89 7d d0          	mov    QWORD PTR [rbp-0x30],rdi
+     fbf:	48 83 e6 07          	and    rsi,0x7
+     fc3:	e8 00 00 00 00       	call   fc8 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x188>	fc4: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+     fc8:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+     fcc:	8b 30                	mov    esi,DWORD PTR [rax]
+     fce:	e8 00 00 00 00       	call   fd3 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x193>	fcf: R_X86_64_PLT32	Counter::promise_type::yield_value(unsigned int)-0x4
+     fd3:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     fd7:	e8 00 00 00 00       	call   fdc <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x19c>	fd8: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+     fdc:	a8 01                	test   al,0x1
+     fde:	75 6c                	jne    104c <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x20c>
+     fe0:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+     fe4:	c6 40 40 01          	mov    BYTE PTR [rax+0x40],0x1
+     fe8:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+     fec:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+     ff0:	e8 9b f5 ff ff       	call   590 <benign_counter(unsigned int, unsigned int)+0x590>
+     ff5:	b0 ff                	mov    al,0xff
+     ff7:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+     ffd:	eb 0a                	jmp    1009 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1c9>
+     fff:	b0 01                	mov    al,0x1
+    1001:	88 85 5f ff ff ff    	mov    BYTE PTR [rbp-0xa1],al
+    1007:	eb 00                	jmp    1009 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1c9>
+    1009:	8a 85 5f ff ff ff    	mov    al,BYTE PTR [rbp-0xa1]
+    100f:	88 85 5e ff ff ff    	mov    BYTE PTR [rbp-0xa2],al
+    1015:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+    101b:	84 c0                	test   al,al
+    101d:	74 2d                	je     104c <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x20c>
+    101f:	eb 00                	jmp    1021 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1e1>
+    1021:	8a 85 5e ff ff ff    	mov    al,BYTE PTR [rbp-0xa2]
+    1027:	2c 01                	sub    al,0x1
+    1029:	0f 85 f1 01 00 00    	jne    1220 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e0>
+    102f:	eb 00                	jmp    1031 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1f1>
+    1031:	b8 02 00 00 00       	mov    eax,0x2
+    1036:	89 85 58 ff ff ff    	mov    DWORD PTR [rbp-0xa8],eax
+    103c:	eb 00                	jmp    103e <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1fe>
+    103e:	8b 85 58 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa8]
+    1044:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+    104a:	eb 1d                	jmp    1069 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x229>
+    104c:	48 8b 7d b0          	mov    rdi,QWORD PTR [rbp-0x50]
+    1050:	e8 00 00 00 00       	call   1055 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x215>	1051: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+    1055:	31 c0                	xor    eax,eax
+    1057:	89 85 50 ff ff ff    	mov    DWORD PTR [rbp-0xb0],eax
+    105d:	8b 85 50 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb0]
+    1063:	89 85 54 ff ff ff    	mov    DWORD PTR [rbp-0xac],eax
+    1069:	8b 85 54 ff ff ff    	mov    eax,DWORD PTR [rbp-0xac]
+    106f:	83 f8 00             	cmp    eax,0x0
+    1072:	89 85 4c ff ff ff    	mov    DWORD PTR [rbp-0xb4],eax
+    1078:	74 0e                	je     1088 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x248>
+    107a:	8b 85 4c ff ff ff    	mov    eax,DWORD PTR [rbp-0xb4]
+    1080:	89 85 60 ff ff ff    	mov    DWORD PTR [rbp-0xa0],eax
+    1086:	eb 35                	jmp    10bd <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x27d>
+    1088:	48 8b 7d a0          	mov    rdi,QWORD PTR [rbp-0x60]
+    108c:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+    1090:	48 89 7d d8          	mov    QWORD PTR [rbp-0x28],rdi
+    1094:	8b 00                	mov    eax,DWORD PTR [rax]
+    1096:	89 c6                	mov    esi,eax
+    1098:	48 89 7d e0          	mov    QWORD PTR [rbp-0x20],rdi
+    109c:	48 83 e6 07          	and    rsi,0x7
+    10a0:	e8 00 00 00 00       	call   10a5 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x265>	10a1: R_X86_64_PLT32	std::array<unsigned int, 8ul>::operator[](unsigned long)-0x4
+    10a5:	8b 08                	mov    ecx,DWORD PTR [rax]
+    10a7:	48 83 c1 08          	add    rcx,0x8
+    10ab:	89 08                	mov    DWORD PTR [rax],ecx
+    10ad:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+    10b1:	8b 08                	mov    ecx,DWORD PTR [rax]
+    10b3:	83 c1 01             	add    ecx,0x1
+    10b6:	89 08                	mov    DWORD PTR [rax],ecx
+    10b8:	e9 c6 fe ff ff       	jmp    f83 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x143>
+    10bd:	8b 85 60 ff ff ff    	mov    eax,DWORD PTR [rbp-0xa0]
+    10c3:	83 f8 07             	cmp    eax,0x7
+    10c6:	89 85 48 ff ff ff    	mov    DWORD PTR [rbp-0xb8],eax
+    10cc:	74 0e                	je     10dc <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x29c>
+    10ce:	8b 85 48 ff ff ff    	mov    eax,DWORD PTR [rbp-0xb8]
+    10d4:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+    10da:	eb 16                	jmp    10f2 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2b2>
+    10dc:	31 c0                	xor    eax,eax
+    10de:	89 85 40 ff ff ff    	mov    DWORD PTR [rbp-0xc0],eax
+    10e4:	eb 00                	jmp    10e6 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2a6>
+    10e6:	8b 85 40 ff ff ff    	mov    eax,DWORD PTR [rbp-0xc0]
+    10ec:	89 85 44 ff ff ff    	mov    DWORD PTR [rbp-0xbc],eax
+    10f2:	8b 85 44 ff ff ff    	mov    eax,DWORD PTR [rbp-0xbc]
+    10f8:	83 f8 00             	cmp    eax,0x0
+    10fb:	89 85 3c ff ff ff    	mov    DWORD PTR [rbp-0xc4],eax
+    1101:	74 11                	je     1114 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2d4>
+    1103:	8b 85 3c ff ff ff    	mov    eax,DWORD PTR [rbp-0xc4]
+    1109:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+    110f:	e9 e0 00 00 00       	jmp    11f4 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3b4>
+    1114:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+    1118:	e8 00 00 00 00       	call   111d <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2dd>	1119: R_X86_64_PLT32	Counter::promise_type::return_void()-0x4
+    111d:	48 8b 7d c0          	mov    rdi,QWORD PTR [rbp-0x40]
+    1121:	e8 00 00 00 00       	call   1126 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2e6>	1122: R_X86_64_PLT32	Counter::promise_type::final_suspend()-0x4
+    1126:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+    112a:	e8 00 00 00 00       	call   112f <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x2ef>	112b: R_X86_64_PLT32	std::__n4861::suspend_always::await_ready() const-0x4
+    112f:	a8 01                	test   al,0x1
+    1131:	75 6f                	jne    11a2 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x362>
+    1133:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+    1137:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+    113e:	48 8b 75 80          	mov    rsi,QWORD PTR [rbp-0x80]
+    1142:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+    1146:	e8 95 f4 ff ff       	call   5e0 <benign_counter(unsigned int, unsigned int)+0x5e0>
+    114b:	b0 ff                	mov    al,0xff
+    114d:	88 85 3b ff ff ff    	mov    BYTE PTR [rbp-0xc5],al
+    1153:	eb 0a                	jmp    115f <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x31f>
+    1155:	b0 01                	mov    al,0x1
+    1157:	88 85 3b ff ff ff    	mov    BYTE PTR [rbp-0xc5],al
+    115d:	eb 00                	jmp    115f <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x31f>
+    115f:	8a 85 3b ff ff ff    	mov    al,BYTE PTR [rbp-0xc5]
+    1165:	88 85 3a ff ff ff    	mov    BYTE PTR [rbp-0xc6],al
+    116b:	8a 85 3a ff ff ff    	mov    al,BYTE PTR [rbp-0xc6]
+    1171:	84 c0                	test   al,al
+    1173:	74 2d                	je     11a2 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x362>
+    1175:	eb 00                	jmp    1177 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x337>
+    1177:	8a 85 3a ff ff ff    	mov    al,BYTE PTR [rbp-0xc6]
+    117d:	2c 01                	sub    al,0x1
+    117f:	0f 85 9b 00 00 00    	jne    1220 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e0>
+    1185:	eb 00                	jmp    1187 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x347>
+    1187:	b8 02 00 00 00       	mov    eax,0x2
+    118c:	89 85 34 ff ff ff    	mov    DWORD PTR [rbp-0xcc],eax
+    1192:	eb 00                	jmp    1194 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x354>
+    1194:	8b 85 34 ff ff ff    	mov    eax,DWORD PTR [rbp-0xcc]
+    119a:	89 85 30 ff ff ff    	mov    DWORD PTR [rbp-0xd0],eax
+    11a0:	eb 1d                	jmp    11bf <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x37f>
+    11a2:	48 8b 7d b8          	mov    rdi,QWORD PTR [rbp-0x48]
+    11a6:	e8 00 00 00 00       	call   11ab <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x36b>	11a7: R_X86_64_PLT32	std::__n4861::suspend_always::await_resume() const-0x4
+    11ab:	31 c0                	xor    eax,eax
+    11ad:	89 85 2c ff ff ff    	mov    DWORD PTR [rbp-0xd4],eax
+    11b3:	8b 85 2c ff ff ff    	mov    eax,DWORD PTR [rbp-0xd4]
+    11b9:	89 85 30 ff ff ff    	mov    DWORD PTR [rbp-0xd0],eax
+    11bf:	8b 85 30 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd0]
+    11c5:	83 f8 00             	cmp    eax,0x0
+    11c8:	89 85 28 ff ff ff    	mov    DWORD PTR [rbp-0xd8],eax
+    11ce:	74 0e                	je     11de <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x39e>
+    11d0:	8b 85 28 ff ff ff    	mov    eax,DWORD PTR [rbp-0xd8]
+    11d6:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+    11dc:	eb 16                	jmp    11f4 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3b4>
+    11de:	31 c0                	xor    eax,eax
+    11e0:	89 85 24 ff ff ff    	mov    DWORD PTR [rbp-0xdc],eax
+    11e6:	eb 00                	jmp    11e8 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3a8>
+    11e8:	8b 85 24 ff ff ff    	mov    eax,DWORD PTR [rbp-0xdc]
+    11ee:	89 85 6c ff ff ff    	mov    DWORD PTR [rbp-0x94],eax
+    11f4:	8b 85 6c ff ff ff    	mov    eax,DWORD PTR [rbp-0x94]
+    11fa:	89 85 20 ff ff ff    	mov    DWORD PTR [rbp-0xe0],eax
+    1200:	eb 0e                	jmp    1210 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3d0>
+    1202:	31 c0                	xor    eax,eax
+    1204:	89 c7                	mov    edi,eax
+    1206:	be 48 00 00 00       	mov    esi,0x48
+    120b:	e8 00 00 00 00       	call   1210 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3d0>	120c: R_X86_64_PLT32	Counter::promise_type::operator delete(void*, unsigned long)-0x4
+    1210:	8b 85 20 ff ff ff    	mov    eax,DWORD PTR [rbp-0xe0]
+    1216:	85 c0                	test   eax,eax
+    1218:	74 04                	je     121e <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3de>
+    121a:	eb 00                	jmp    121c <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3dc>
+    121c:	eb 02                	jmp    1220 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e0>
+    121e:	eb 00                	jmp    1220 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e0>
+    1220:	eb 00                	jmp    1222 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x3e2>
+    1222:	48 81 c4 f0 00 00 00 	add    rsp,0xf0
+    1229:	5d                   	pop    rbp
+    122a:	c3                   	ret
+    122b:	48 8b 45 80          	mov    rax,QWORD PTR [rbp-0x80]
+    122f:	8a 48 40             	mov    cl,BYTE PTR [rax+0x40]
+    1232:	88 8d 1f ff ff ff    	mov    BYTE PTR [rbp-0xe1],cl
+    1238:	48 83 38 00          	cmp    QWORD PTR [rax],0x0
+    123c:	0f 84 13 ff ff ff    	je     1155 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x315>
+    1242:	8a 85 1f ff ff ff    	mov    al,BYTE PTR [rbp-0xe1]
+    1248:	a8 03                	test   al,0x3
+    124a:	0f 84 5d fc ff ff    	je     ead <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x6d>
+    1250:	eb 00                	jmp    1252 <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x412>
+    1252:	e9 a8 fd ff ff       	jmp    fff <benign_counter(unsigned int, unsigned int) [clone .cleanup]+0x1bf>
+
+Disassembly of section .text._ZN7Counter12promise_typeC2Ev:
+
+0000000000000000 <Counter::promise_type::promise_type()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  10:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+  16:	5d                   	pop    rbp
+  17:	c3                   	ret
+
+Disassembly of section .text._ZN7Counter12promise_type17get_return_objectEv:
+
+0000000000000000 <Counter::promise_type::get_return_object()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 30          	sub    rsp,0x30
+   c:	48 89 7d d0          	mov    QWORD PTR [rbp-0x30],rdi
+  10:	48 89 f8             	mov    rax,rdi
+  13:	48 89 45 d8          	mov    QWORD PTR [rbp-0x28],rax
+  17:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+  1b:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+  1f:	48 8b 7d f0          	mov    rdi,QWORD PTR [rbp-0x10]
+  23:	e8 00 00 00 00       	call   28 <Counter::promise_type::get_return_object()+0x28>	24: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)-0x4
+  28:	48 89 45 e0          	mov    QWORD PTR [rbp-0x20],rax
+  2c:	eb 00                	jmp    2e <Counter::promise_type::get_return_object()+0x2e>
+  2e:	48 8b 7d d0          	mov    rdi,QWORD PTR [rbp-0x30]
+  32:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  36:	48 89 45 e8          	mov    QWORD PTR [rbp-0x18],rax
+  3a:	48 8b 75 e8          	mov    rsi,QWORD PTR [rbp-0x18]
+  3e:	e8 00 00 00 00       	call   43 <Counter::promise_type::get_return_object()+0x43>	3f: R_X86_64_PLT32	Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)-0x4
+  43:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+  47:	48 83 c4 30          	add    rsp,0x30
+  4b:	5d                   	pop    rbp
+  4c:	c3                   	ret
+  4d:	f3 0f 1e fa          	endbr64
+  51:	48 89 c7             	mov    rdi,rax
+  54:	e8 00 00 00 00       	call   59 <Counter::promise_type::get_return_object()+0x59>	55: R_X86_64_PLT32	__clang_call_terminate-0x4
+
+Disassembly of section .text._ZN7Counter12promise_type15initial_suspendEv:
+
+0000000000000000 <Counter::promise_type::initial_suspend()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	5d                   	pop    rbp
+   d:	c3                   	ret
+
+Disassembly of section .text._ZNKSt7__n486114suspend_always11await_readyEv:
+
+0000000000000000 <std::__n4861::suspend_always::await_ready() const>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	31 c0                	xor    eax,eax
+   e:	24 01                	and    al,0x1
+  10:	5d                   	pop    rbp
+  11:	c3                   	ret
+
+Disassembly of section .text._ZNKSt7__n486114suspend_always13await_suspendENS_16coroutine_handleIvEE:
+
+0000000000000000 <std::__n4861::suspend_always::await_suspend(std::__n4861::coroutine_handle<void>) const>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 75 f8          	mov    QWORD PTR [rbp-0x8],rsi
+   c:	48 89 7d f0          	mov    QWORD PTR [rbp-0x10],rdi
+  10:	5d                   	pop    rbp
+  11:	c3                   	ret
+
+Disassembly of section .text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_addressEPv:
+
+0000000000000000 <std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 20          	sub    rsp,0x20
+   c:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  15:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  19:	48 89 7d e8          	mov    QWORD PTR [rbp-0x18],rdi
+  1d:	48 8d 7d f0          	lea    rdi,[rbp-0x10]
+  21:	e8 00 00 00 00       	call   26 <std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)+0x26>	22: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::coroutine_handle()-0x4
+  26:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  2a:	48 89 45 f0          	mov    QWORD PTR [rbp-0x10],rax
+  2e:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  32:	48 89 45 e0          	mov    QWORD PTR [rbp-0x20],rax
+  36:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  3f:	48 8b 4d f8          	mov    rcx,QWORD PTR [rbp-0x8]
+  43:	48 39 c8             	cmp    rax,rcx
+  46:	75 0a                	jne    52 <std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)+0x52>
+  48:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  4c:	48 83 c4 20          	add    rsp,0x20
+  50:	5d                   	pop    rbp
+  51:	c3                   	ret
+  52:	e8 00 00 00 00       	call   57 <std::__n4861::coroutine_handle<Counter::promise_type>::from_address(void*)+0x57>	53: R_X86_64_PLT32	__stack_chk_fail-0x4
+
+Disassembly of section .text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvNS0_IvEEEv:
+
+0000000000000000 <std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 10          	sub    rsp,0x10
+   c:	48 89 7d f0          	mov    QWORD PTR [rbp-0x10],rdi
+  10:	48 8b 7d f0          	mov    rdi,QWORD PTR [rbp-0x10]
+  14:	e8 00 00 00 00       	call   19 <std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const+0x19>	15: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::address() const-0x4
+  19:	48 89 c7             	mov    rdi,rax
+  1c:	e8 00 00 00 00       	call   21 <std::__n4861::coroutine_handle<Counter::promise_type>::operator std::__n4861::coroutine_handle<void>() const+0x21>	1d: R_X86_64_PLT32	std::__n4861::coroutine_handle<void>::from_address(void*)-0x4
+  21:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  25:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  29:	48 83 c4 10          	add    rsp,0x10
+  2d:	5d                   	pop    rbp
+  2e:	c3                   	ret
+
+Disassembly of section .text._ZNKSt7__n486114suspend_always12await_resumeEv:
+
+0000000000000000 <std::__n4861::suspend_always::await_resume() const>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	5d                   	pop    rbp
+   d:	c3                   	ret
+
+Disassembly of section .text._ZNSt5arrayIjLm8EEixEm:
+
+0000000000000000 <std::array<unsigned int, 8ul>::operator[](unsigned long)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+  10:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  14:	48 8b 4d f0          	mov    rcx,QWORD PTR [rbp-0x10]
+  18:	48 c1 e1 02          	shl    rcx,0x2
+  1c:	48 01 c8             	add    rax,rcx
+  1f:	5d                   	pop    rbp
+  20:	c3                   	ret
+
+Disassembly of section .text._ZN7Counter12promise_type11yield_valueEj:
+
+0000000000000000 <Counter::promise_type::yield_value(unsigned int)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	89 75 f4             	mov    DWORD PTR [rbp-0xc],esi
+   f:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  13:	8b 4d f4             	mov    ecx,DWORD PTR [rbp-0xc]
+  16:	89 08                	mov    DWORD PTR [rax],ecx
+  18:	5d                   	pop    rbp
+  19:	c3                   	ret
+
+Disassembly of section .text._ZN7Counter12promise_type11return_voidEv:
+
+0000000000000000 <Counter::promise_type::return_void()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	5d                   	pop    rbp
+   d:	c3                   	ret
+
+Disassembly of section .text._ZN7Counter12promise_type13final_suspendEv:
+
+0000000000000000 <Counter::promise_type::final_suspend()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	5d                   	pop    rbp
+   d:	c3                   	ret
+
+Disassembly of section .text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_promiseERS2_:
+
+0000000000000000 <std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 20          	sub    rsp,0x20
+   c:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  15:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  19:	48 89 7d e8          	mov    QWORD PTR [rbp-0x18],rdi
+  1d:	48 8d 7d f0          	lea    rdi,[rbp-0x10]
+  21:	e8 00 00 00 00       	call   26 <std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)+0x26>	22: R_X86_64_PLT32	std::__n4861::coroutine_handle<Counter::promise_type>::coroutine_handle()-0x4
+  26:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  2a:	48 83 c0 f0          	add    rax,0xfffffffffffffff0
+  2e:	48 89 45 f0          	mov    QWORD PTR [rbp-0x10],rax
+  32:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  36:	48 89 45 e0          	mov    QWORD PTR [rbp-0x20],rax
+  3a:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  43:	48 8b 4d f8          	mov    rcx,QWORD PTR [rbp-0x8]
+  47:	48 39 c8             	cmp    rax,rcx
+  4a:	75 0a                	jne    56 <std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)+0x56>
+  4c:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  50:	48 83 c4 20          	add    rsp,0x20
+  54:	5d                   	pop    rbp
+  55:	c3                   	ret
+  56:	e8 00 00 00 00       	call   5b <std::__n4861::coroutine_handle<Counter::promise_type>::from_promise(Counter::promise_type&)+0x5b>	57: R_X86_64_PLT32	__stack_chk_fail-0x4
+
+Disassembly of section .text.__clang_call_terminate:
+
+0000000000000000 <__clang_call_terminate>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	e8 00 00 00 00       	call   d <__clang_call_terminate+0xd>	9: R_X86_64_PLT32	__cxa_begin_catch-0x4
+   d:	e8 00 00 00 00       	call   12 <__clang_call_terminate+0x12>	e: R_X86_64_PLT32	std::terminate()-0x4
+
+Disassembly of section .text._ZN7CounterC2ENSt7__n486116coroutine_handleINS_12promise_typeEEE:
+
+0000000000000000 <Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 20          	sub    rsp,0x20
+   c:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  15:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  19:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+  1d:	48 89 7d e8          	mov    QWORD PTR [rbp-0x18],rdi
+  21:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  25:	48 8b 4d f0          	mov    rcx,QWORD PTR [rbp-0x10]
+  29:	48 89 08             	mov    QWORD PTR [rax],rcx
+  2c:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  35:	48 8b 4d f8          	mov    rcx,QWORD PTR [rbp-0x8]
+  39:	48 39 c8             	cmp    rax,rcx
+  3c:	75 06                	jne    44 <Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)+0x44>
+  3e:	48 83 c4 20          	add    rsp,0x20
+  42:	5d                   	pop    rbp
+  43:	c3                   	ret
+  44:	e8 00 00 00 00       	call   49 <Counter::Counter(std::__n4861::coroutine_handle<Counter::promise_type>)+0x49>	45: R_X86_64_PLT32	__stack_chk_fail-0x4
+
+Disassembly of section .text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEEC2Ev:
+
+0000000000000000 <std::__n4861::coroutine_handle<Counter::promise_type>::coroutine_handle()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  10:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+  17:	5d                   	pop    rbp
+  18:	c3                   	ret
+
+Disassembly of section .text._ZNSt7__n486116coroutine_handleIvE12from_addressEPv:
+
+0000000000000000 <std::__n4861::coroutine_handle<void>::from_address(void*)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 20          	sub    rsp,0x20
+   c:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  15:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  19:	48 89 7d e8          	mov    QWORD PTR [rbp-0x18],rdi
+  1d:	48 8d 7d f0          	lea    rdi,[rbp-0x10]
+  21:	e8 00 00 00 00       	call   26 <std::__n4861::coroutine_handle<void>::from_address(void*)+0x26>	22: R_X86_64_PLT32	std::__n4861::coroutine_handle<void>::coroutine_handle()-0x4
+  26:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  2a:	48 89 45 f0          	mov    QWORD PTR [rbp-0x10],rax
+  2e:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  32:	48 89 45 e0          	mov    QWORD PTR [rbp-0x20],rax
+  36:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+  3f:	48 8b 4d f8          	mov    rcx,QWORD PTR [rbp-0x8]
+  43:	48 39 c8             	cmp    rax,rcx
+  46:	75 0a                	jne    52 <std::__n4861::coroutine_handle<void>::from_address(void*)+0x52>
+  48:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  4c:	48 83 c4 20          	add    rsp,0x20
+  50:	5d                   	pop    rbp
+  51:	c3                   	ret
+  52:	e8 00 00 00 00       	call   57 <std::__n4861::coroutine_handle<void>::from_address(void*)+0x57>	53: R_X86_64_PLT32	__stack_chk_fail-0x4
+
+Disassembly of section .text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7addressEv:
+
+0000000000000000 <std::__n4861::coroutine_handle<Counter::promise_type>::address() const>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  10:	48 8b 00             	mov    rax,QWORD PTR [rax]
+  13:	5d                   	pop    rbp
+  14:	c3                   	ret
+
+Disassembly of section .text._ZNSt7__n486116coroutine_handleIvEC2Ev:
+
+0000000000000000 <std::__n4861::coroutine_handle<void>::coroutine_handle()>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   c:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  10:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+  17:	5d                   	pop    rbp
+  18:	c3                   	ret

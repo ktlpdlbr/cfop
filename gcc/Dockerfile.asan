@@ -1,0 +1,11 @@
+ARG BASE_IMAGE=cispacfop/cfop_gcc_poc:1.0.0
+FROM $BASE_IMAGE
+
+WORKDIR /opt/pocs
+COPY src/Makefile src/gccpoc.h src/gccpoc_1.cpp src/gccpoc_2.cpp src/gccpoc_safe.cpp src/gccpoc_exploit.py ./
+RUN make safe-asan
+
+ENV ASAN_OPTIONS=detect_leaks=1:halt_on_error=1
+USER 65534:65534
+ENTRYPOINT ["sh", "-c", "echo 0 | tee /proc/sys/kernel/randomize_va_space && exec \"$@\"", "--"]
+CMD ["/bin/bash"]

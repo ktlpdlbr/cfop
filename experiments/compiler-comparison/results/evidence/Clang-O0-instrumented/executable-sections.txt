@@ -1,0 +1,34 @@
+/build/Clang-O0-instrumented/counter  :
+section               size    addr
+.interp                 28     792
+.note.gnu.property      48     824
+.note.gnu.build-id      36     872
+.note.ABI-tag           32     908
+.gnu.hash               36     944
+.dynsym                432     984
+.dynstr                350    1416
+.gnu.version            36    1766
+.gnu.version_r         144    1808
+.rela.dyn              240    1952
+.rela.plt              240    2192
+.init                   27    4096
+.plt                   176    4128
+.plt.got                16    4304
+.plt.sec               160    4320
+.text                 9539    4480
+.fini                   13   14020
+.rodata                424   16384
+.eh_frame_hdr          460   16808
+.eh_frame             1916   17272
+.gcc_except_table       72   19188
+.init_array              8   23960
+.fini_array              8   23968
+.dynamic               528   23976
+.got                    48   24504
+.got.plt               104   24552
+.data                   24   24656
+.bss                    40   24680
+.comment               123       0
+Total                15308
+
+

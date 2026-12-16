@@ -1,0 +1,33 @@
+/build/Clang-O2-baseline/counter  :
+section              size    addr
+.interp                28     792
+.note.gnu.property     32     824
+.note.gnu.build-id     36     856
+.note.ABI-tag          32     892
+.gnu.hash              36     928
+.dynsym               384     968
+.dynstr               317    1352
+.gnu.version           32    1670
+.gnu.version_r        128    1704
+.rela.dyn             240    1832
+.rela.plt             192    2072
+.init                  27    4096
+.plt                  144    4128
+.plt.got                8    4272
+.text                1547    4288
+.fini                  13    5836
+.rodata               212    8192
+.eh_frame_hdr          92    8404
+.eh_frame             384    8496
+.gcc_except_table      48    8880
+.init_array             8   15768
+.fini_array             8   15776
+.dynamic              528   15784
+.got                   48   16312
+.got.plt               88   16360
+.data                  24   16448
+.bss                   40   16472
+.comment              123       0
+Total                4799
+
+

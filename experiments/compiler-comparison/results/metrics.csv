@@ -1,0 +1,9 @@
+compiler,optimization,profile,frame_bytes,coroutine_function_bytes,translation_unit_code_bytes,endbr64,stack_chk_fail_refs
+GCC,O0,baseline,96,1209,1680,0,0
+GCC,O2,baseline,96,381,389,0,0
+GCC,O0,instrumented,96,1343,2007,6,4
+GCC,O2,instrumented,96,389,393,3,0
+Clang,O0,baseline,72,4381,5125,0,0
+Clang,O2,baseline,72,200,218,0,0
+Clang,O0,instrumented,72,4439,5433,4,1
+Clang,O2,instrumented,72,212,222,3,0

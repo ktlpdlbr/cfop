@@ -1,0 +1,6 @@
+FROM cfop_gcc_poc:latest
+WORKDIR /opt/pocs
+COPY src/Makefile src/gccpoc.h src/gccpoc_1.cpp src/gccpoc_2.cpp src/gccpocexploit.py ./
+RUN make -B asan
+ENTRYPOINT []
+CMD ["/bin/bash"]

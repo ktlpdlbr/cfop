@@ -1,0 +1,33 @@
+/build/GCC-O2-instrumented/counter  :
+section              size    addr
+.interp                28     792
+.note.gnu.property     48     824
+.note.gnu.build-id     36     872
+.note.ABI-tag          32     908
+.gnu.hash              40     944
+.dynsym               360     984
+.dynstr               318    1344
+.gnu.version           30    1662
+.gnu.version_r        160    1696
+.rela.dyn             240    1856
+.rela.plt             168    2096
+.init                  27    4096
+.plt                  128    4128
+.plt.got               16    4256
+.plt.sec              112    4272
+.text                1415    4384
+.fini                  13    5800
+.rodata               172    8192
+.eh_frame_hdr         116    8364
+.eh_frame             480    8480
+.gcc_except_table      27    8960
+.init_array             8   15720
+.fini_array             8   15728
+.dynamic              528   15736
+.got                  120   16264
+.data                  24   16384
+.bss                   40   16416
+.comment               38       0
+Total                4732
+
+

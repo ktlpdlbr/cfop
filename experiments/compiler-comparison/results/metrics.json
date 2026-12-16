@@ -1,0 +1,1177 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-15T22:12:26.148889+00:00",
+    "host": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "source_sha256": {
+      "coroutine.hpp": "f667d77071882f1134965942abfa65fcf1f9f705756ce94df795211d4501269e",
+      "coroutine.cpp": "9591ce28bcd75f203b6f54238d8dea9aa59ab3183b25361711049a564c5d164a",
+      "driver.cpp": "495427e5753923b03bdce916e6960beba912ed26cb528595a592530fbca25044",
+      "run.py": "934569c34831e61b2bc43a5da9372968f045b94e8a61072a8fe8c2cae8f7e492"
+    },
+    "common_flags": [
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fPIE",
+      "-fno-lto"
+    ],
+    "profiles": {
+      "baseline": [
+        "-fcf-protection=none",
+        "-fno-stack-protector"
+      ],
+      "instrumented": [
+        "-fcf-protection=full",
+        "-fstack-protector-strong"
+      ]
+    },
+    "compilers": {
+      "GCC": {
+        "command": "g++",
+        "version": "g++ (Ubuntu 13.2.0-23ubuntu4) 13.2.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "target": "x86_64-linux-gnu",
+        "libstdcxx": "/usr/lib/gcc/x86_64-linux-gnu/13/libstdc++.so",
+        "libstdcxx_sha256": "a68762c86d371e6041f03f03a33a78fa235809ae7d81c90185940c93c3535aed"
+      },
+      "Clang": {
+        "command": "clang++",
+        "version": "Ubuntu clang version 19.1.3 (++20241102100914+ab51eccf88f5-1~exp1~20241102221031.59)\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/lib/llvm-19/bin\n",
+        "target": "x86_64-pc-linux-gnu",
+        "libstdcxx": "/usr/lib/gcc/x86_64-linux-gnu/13/libstdc++.so",
+        "libstdcxx_sha256": "a68762c86d371e6041f03f03a33a78fa235809ae7d81c90185940c93c3535aed"
+      }
+    },
+    "invocation": "python3 run.py --docker-image cfop_clang_poc:latest",
+    "docker": {
+      "image_requested": "cfop_clang_poc:latest",
+      "image_id": "sha256:0a3306f4473262abec16a254bbb9a5753ed09fe640c18aae46cfede900198078",
+      "repo_digests": [],
+      "entrypoint_override": "/bin/sleep",
+      "network": "none"
+    },
+    "environment": {
+      "os": "PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.1 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+      "architecture": "x86_64\n",
+      "binutils": "GNU objdump (GNU Binutils for Ubuntu) 2.42\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis program is free software; you may redistribute it under the terms of\nthe GNU General Public License version 3 or (at your option) any later version.\nThis program has absolutely no warranty.\n",
+      "linker": "GNU ld (GNU Binutils for Ubuntu) 2.42\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis program is free software; you may redistribute it under the terms of\nthe GNU General Public License version 3 or (at your option) a later version.\nThis program has absolutely no warranty.\n",
+      "glibc": "ldd (Ubuntu GLIBC 2.39-0ubuntu8.3) 2.39\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\nWritten by Roland McGrath and Ulrich Drepper.\n"
+    },
+    "same_libstdcxx": true,
+    "same_header_version": true
+  },
+  "measurements": [
+    {
+      "configuration": "GCC-O0-baseline",
+      "compiler": "GCC",
+      "optimization": "O0",
+      "profile": "baseline",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O0",
+        "-fcf-protection=none",
+        "-fno-stack-protector"
+      ],
+      "frame_bytes": 96,
+      "coroutine_function_bytes": 1209,
+      "translation_unit_code_bytes": 1680,
+      "code_sections": {
+        ".text": 1209,
+        ".text._ZNSt7__n486116coroutine_handleIvE12from_addressEPv": 30,
+        ".text._ZNKSt7__n486114suspend_always11await_readyEv": 15,
+        ".text._ZNKSt7__n486114suspend_always13await_suspendENS_16coroutine_handleIvEE": 15,
+        ".text._ZNKSt7__n486114suspend_always12await_resumeEv": 11,
+        ".text._ZN7Counter12promise_type17get_return_objectEv": 52,
+        ".text._ZN7Counter12promise_type15initial_suspendEv": 11,
+        ".text._ZN7Counter12promise_type13final_suspendEv": 11,
+        ".text._ZN7Counter12promise_type11yield_valueEj": 23,
+        ".text._ZN7Counter12promise_type11return_voidEv": 11,
+        ".text._ZN7CounterC2ENSt7__n486116coroutine_handleINS_12promise_typeEEE": 26,
+        ".text._ZN7CounterD2Ev": 43,
+        ".text._ZN7Counter12promise_typeC2Ev": 21,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_promiseERS2_": 34,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvbEv": 23,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7destroyEv": 31,
+        ".text._ZNSt5arrayIjLm8EEixEm": 33,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvNS0_IvEEEv": 34,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_addressEPv": 30,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7addressEv": 17
+      },
+      "endbr64": 0,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]",
+          "bytes": 901,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]",
+          "bytes": 47,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 261,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [],
+      "executable_cet_properties": [],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": null,
+        "__SSP_STRONG__": null
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/GCC-O0-baseline"
+    },
+    {
+      "configuration": "GCC-O2-baseline",
+      "compiler": "GCC",
+      "optimization": "O2",
+      "profile": "baseline",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O2",
+        "-fcf-protection=none",
+        "-fno-stack-protector"
+      ],
+      "frame_bytes": 96,
+      "coroutine_function_bytes": 381,
+      "translation_unit_code_bytes": 389,
+      "code_sections": {
+        ".text": 387,
+        ".text.unlikely": 2
+      },
+      "endbr64": 0,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]",
+          "bytes": 270,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor] [clone .cold]",
+          "bytes": 2,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]",
+          "bytes": 10,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 99,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [],
+      "executable_cet_properties": [],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": null,
+        "__SSP_STRONG__": null
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/GCC-O2-baseline"
+    },
+    {
+      "configuration": "GCC-O0-instrumented",
+      "compiler": "GCC",
+      "optimization": "O0",
+      "profile": "instrumented",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O0",
+        "-fcf-protection=full",
+        "-fstack-protector-strong"
+      ],
+      "frame_bytes": 96,
+      "coroutine_function_bytes": 1343,
+      "translation_unit_code_bytes": 2007,
+      "code_sections": {
+        ".text": 1343,
+        ".text._ZNSt7__n486116coroutine_handleIvE12from_addressEPv": 73,
+        ".text._ZNKSt7__n486114suspend_always11await_readyEv": 19,
+        ".text._ZNKSt7__n486114suspend_always13await_suspendENS_16coroutine_handleIvEE": 19,
+        ".text._ZNKSt7__n486114suspend_always12await_resumeEv": 15,
+        ".text._ZN7Counter12promise_type17get_return_objectEv": 56,
+        ".text._ZN7Counter12promise_type15initial_suspendEv": 15,
+        ".text._ZN7Counter12promise_type13final_suspendEv": 15,
+        ".text._ZN7Counter12promise_type11yield_valueEj": 27,
+        ".text._ZN7Counter12promise_type11return_voidEv": 15,
+        ".text._ZN7CounterC2ENSt7__n486116coroutine_handleINS_12promise_typeEEE": 30,
+        ".text._ZN7CounterD2Ev": 47,
+        ".text._ZN7Counter12promise_typeC2Ev": 25,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_promiseERS2_": 77,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvbEv": 27,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7destroyEv": 35,
+        ".text._ZNSt5arrayIjLm8EEixEm": 37,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvNS0_IvEEEv": 38,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_addressEPv": 73,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7addressEv": 21
+      },
+      "endbr64": 6,
+      "stack_chk_fail_refs": 4,
+      "functions": [
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]",
+          "bytes": 944,
+          "endbr64": 2,
+          "stack_chk_fail_refs": 1
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]",
+          "bytes": 51,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 348,
+          "endbr64": 3,
+          "stack_chk_fail_refs": 3
+        }
+      ],
+      "object_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "executable_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": "3",
+        "__SSP_STRONG__": "3"
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/GCC-O0-instrumented"
+    },
+    {
+      "configuration": "GCC-O2-instrumented",
+      "compiler": "GCC",
+      "optimization": "O2",
+      "profile": "instrumented",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O2",
+        "-fcf-protection=full",
+        "-fstack-protector-strong"
+      ],
+      "frame_bytes": 96,
+      "coroutine_function_bytes": 389,
+      "translation_unit_code_bytes": 393,
+      "code_sections": {
+        ".text": 391,
+        ".text.unlikely": 2
+      },
+      "endbr64": 3,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]",
+          "bytes": 270,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor] [clone .cold]",
+          "bytes": 2,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]",
+          "bytes": 14,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 103,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "executable_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": "3",
+        "__SSP_STRONG__": "3"
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 96,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/GCC-O2-instrumented"
+    },
+    {
+      "configuration": "Clang-O0-baseline",
+      "compiler": "Clang",
+      "optimization": "O0",
+      "profile": "baseline",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O0",
+        "-fcf-protection=none",
+        "-fno-stack-protector"
+      ],
+      "frame_bytes": 72,
+      "coroutine_function_bytes": 4381,
+      "translation_unit_code_bytes": 5125,
+      "code_sections": {
+        ".text": 4643,
+        ".text._ZN7Counter12promise_typeC2Ev": 20,
+        ".text._ZN7Counter12promise_type17get_return_objectEv": 81,
+        ".text._ZN7Counter12promise_type15initial_suspendEv": 10,
+        ".text._ZNKSt7__n486114suspend_always11await_readyEv": 14,
+        ".text._ZNKSt7__n486114suspend_always13await_suspendENS_16coroutine_handleIvEE": 14,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_addressEPv": 39,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvNS0_IvEEEv": 43,
+        ".text._ZNKSt7__n486114suspend_always12await_resumeEv": 10,
+        ".text._ZNSt5arrayIjLm8EEixEm": 29,
+        ".text._ZN7Counter12promise_type11yield_valueEj": 22,
+        ".text._ZN7Counter12promise_type11return_voidEv": 10,
+        ".text._ZN7Counter12promise_type13final_suspendEv": 10,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_promiseERS2_": 43,
+        ".text.__clang_call_terminate": 14,
+        ".text._ZN7CounterC2ENSt7__n486116coroutine_handleINS_12promise_typeEEE": 25,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEEC2Ev": 21,
+        ".text._ZNSt7__n486116coroutine_handleIvE12from_addressEPv": 39,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7addressEv": 17,
+        ".text._ZNSt7__n486116coroutine_handleIvEC2Ev": 21
+      },
+      "endbr64": 0,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 1294,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .cleanup]",
+          "bytes": 1043,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .destroy]",
+          "bytes": 1051,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .resume]",
+          "bytes": 993,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [],
+      "executable_cet_properties": [],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": null,
+        "__SSP_STRONG__": null
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/Clang-O0-baseline"
+    },
+    {
+      "configuration": "Clang-O2-baseline",
+      "compiler": "Clang",
+      "optimization": "O2",
+      "profile": "baseline",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O2",
+        "-fcf-protection=none",
+        "-fno-stack-protector"
+      ],
+      "frame_bytes": 72,
+      "coroutine_function_bytes": 200,
+      "translation_unit_code_bytes": 218,
+      "code_sections": {
+        ".text": 218
+      },
+      "endbr64": 0,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 70,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .destroy]",
+          "bytes": 10,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .resume]",
+          "bytes": 120,
+          "endbr64": 0,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [],
+      "executable_cet_properties": [],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": null,
+        "__SSP_STRONG__": null
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/Clang-O2-baseline"
+    },
+    {
+      "configuration": "Clang-O0-instrumented",
+      "compiler": "Clang",
+      "optimization": "O0",
+      "profile": "instrumented",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O0",
+        "-fcf-protection=full",
+        "-fstack-protector-strong"
+      ],
+      "frame_bytes": 72,
+      "coroutine_function_bytes": 4439,
+      "translation_unit_code_bytes": 5433,
+      "code_sections": {
+        ".text": 4695,
+        ".text._ZN7Counter12promise_typeC2Ev": 24,
+        ".text._ZN7Counter12promise_type17get_return_objectEv": 89,
+        ".text._ZN7Counter12promise_type15initial_suspendEv": 14,
+        ".text._ZNKSt7__n486114suspend_always11await_readyEv": 18,
+        ".text._ZNKSt7__n486114suspend_always13await_suspendENS_16coroutine_handleIvEE": 18,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_addressEPv": 87,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEEcvNS0_IvEEEv": 47,
+        ".text._ZNKSt7__n486114suspend_always12await_resumeEv": 14,
+        ".text._ZNSt5arrayIjLm8EEixEm": 33,
+        ".text._ZN7Counter12promise_type11yield_valueEj": 26,
+        ".text._ZN7Counter12promise_type11return_voidEv": 14,
+        ".text._ZN7Counter12promise_type13final_suspendEv": 14,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEE12from_promiseERS2_": 91,
+        ".text.__clang_call_terminate": 18,
+        ".text._ZN7CounterC2ENSt7__n486116coroutine_handleINS_12promise_typeEEE": 73,
+        ".text._ZNSt7__n486116coroutine_handleIN7Counter12promise_typeEEC2Ev": 25,
+        ".text._ZNSt7__n486116coroutine_handleIvE12from_addressEPv": 87,
+        ".text._ZNKSt7__n486116coroutine_handleIN7Counter12promise_typeEE7addressEv": 21,
+        ".text._ZNSt7__n486116coroutine_handleIvEC2Ev": 25
+      },
+      "endbr64": 4,
+      "stack_chk_fail_refs": 1,
+      "functions": [
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 1340,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 1
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .cleanup]",
+          "bytes": 1047,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .destroy]",
+          "bytes": 1055,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .resume]",
+          "bytes": 997,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "executable_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": "3",
+        "__SSP_STRONG__": "2"
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/Clang-O0-instrumented"
+    },
+    {
+      "configuration": "Clang-O2-instrumented",
+      "compiler": "Clang",
+      "optimization": "O2",
+      "profile": "instrumented",
+      "flags": [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fPIE",
+        "-fno-lto",
+        "-O2",
+        "-fcf-protection=full",
+        "-fstack-protector-strong"
+      ],
+      "frame_bytes": 72,
+      "coroutine_function_bytes": 212,
+      "translation_unit_code_bytes": 222,
+      "code_sections": {
+        ".text": 222
+      },
+      "endbr64": 3,
+      "stack_chk_fail_refs": 0,
+      "functions": [
+        {
+          "name": "benign_counter(unsigned int, unsigned int)",
+          "bytes": 74,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .destroy]",
+          "bytes": 14,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        },
+        {
+          "name": "benign_counter(unsigned int, unsigned int) [clone .resume]",
+          "bytes": 124,
+          "endbr64": 1,
+          "stack_chk_fail_refs": 0
+        }
+      ],
+      "object_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "executable_cet_properties": [
+        "IBT",
+        "SHSTK"
+      ],
+      "macros": {
+        "__GLIBCXX__": "20240412",
+        "_GLIBCXX_RELEASE": "13",
+        "__CET__": "3",
+        "__SSP_STRONG__": "2"
+      },
+      "trials": [
+        {
+          "count": 0,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": true
+        },
+        {
+          "count": 1,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 1,
+          "checksum": 7,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 255,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 41,
+          "consume_limit": null,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 17,
+          "checksum": 833,
+          "complete": true
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 3,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 3,
+          "checksum": 24,
+          "complete": false
+        },
+        {
+          "count": 17,
+          "seed": 7,
+          "consume_limit": 0,
+          "frame_bytes": 72,
+          "allocations": 1,
+          "deallocations": 1,
+          "yielded": 0,
+          "checksum": 0,
+          "complete": false
+        }
+      ],
+      "evidence": "evidence/Clang-O2-instrumented"
+    }
+  ]
+}

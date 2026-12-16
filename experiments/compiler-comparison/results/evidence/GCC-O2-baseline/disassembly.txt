@@ -1,0 +1,116 @@
+
+/build/GCC-O2-baseline/coroutine.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]>:
+   0:	0f b7 47 28          	movzx  eax,WORD PTR [rdi+0x28]
+   4:	a8 01                	test   al,0x1
+   6:	74 28                	je     30 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x30>
+   8:	66 83 f8 07          	cmp    ax,0x7
+   c:	0f 87 00 00 00 00    	ja     12 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x12>	e: R_X86_64_PC32	.text.unlikely-0x4
+  12:	ba aa 00 00 00       	mov    edx,0xaa
+  17:	48 0f a3 c2          	bt     rdx,rax
+  1b:	0f 83 00 00 00 00    	jae    21 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x21>	1d: R_X86_64_PC32	.text.unlikely-0x4
+  21:	80 7f 2a 00          	cmp    BYTE PTR [rdi+0x2a],0x0
+  25:	75 79                	jne    a0 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xa0>
+  27:	c3                   	ret
+  28:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  30:	66 83 f8 04          	cmp    ax,0x4
+  34:	0f 84 be 00 00 00    	je     f8 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xf8>
+  3a:	0f 87 88 00 00 00    	ja     c8 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xc8>
+  40:	66 85 c0             	test   ax,ax
+  43:	74 6b                	je     b0 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xb0>
+  45:	c6 47 2b 01          	mov    BYTE PTR [rdi+0x2b],0x1
+  49:	66 0f ef c0          	pxor   xmm0,xmm0
+  4d:	8b 4f 24             	mov    ecx,DWORD PTR [rdi+0x24]
+  50:	31 c0                	xor    eax,eax
+  52:	c7 47 50 00 00 00 00 	mov    DWORD PTR [rdi+0x50],0x0
+  59:	0f 11 47 30          	movups XMMWORD PTR [rdi+0x30],xmm0
+  5d:	0f 11 47 40          	movups XMMWORD PTR [rdi+0x40],xmm0
+  61:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  68:	89 c2                	mov    edx,eax
+  6a:	01 c8                	add    eax,ecx
+  6c:	89 44 97 30          	mov    DWORD PTR [rdi+rdx*4+0x30],eax
+  70:	8b 47 50             	mov    eax,DWORD PTR [rdi+0x50]
+  73:	83 c0 01             	add    eax,0x1
+  76:	89 47 50             	mov    DWORD PTR [rdi+0x50],eax
+  79:	83 f8 07             	cmp    eax,0x7
+  7c:	76 ea                	jbe    68 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x68>
+  7e:	31 c0                	xor    eax,eax
+  80:	89 47 54             	mov    DWORD PTR [rdi+0x54],eax
+  83:	3b 47 20             	cmp    eax,DWORD PTR [rdi+0x20]
+  86:	72 58                	jb     e0 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xe0>
+  88:	b8 06 00 00 00       	mov    eax,0x6
+  8d:	48 c7 07 00 00 00 00 	mov    QWORD PTR [rdi],0x0
+  94:	66 89 47 28          	mov    WORD PTR [rdi+0x28],ax
+  98:	c3                   	ret
+  99:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  a0:	be 60 00 00 00       	mov    esi,0x60
+  a5:	e9 00 00 00 00       	jmp    aa <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xaa>	a6: R_X86_64_PLT32	Counter::promise_type::operator delete(void*, unsigned long)-0x4
+  aa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  b0:	b9 02 00 00 00       	mov    ecx,0x2
+  b5:	48 89 7f 18          	mov    QWORD PTR [rdi+0x18],rdi
+  b9:	c6 47 2b 00          	mov    BYTE PTR [rdi+0x2b],0x0
+  bd:	66 89 4f 28          	mov    WORD PTR [rdi+0x28],cx
+  c1:	c3                   	ret
+  c2:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  c8:	66 83 f8 06          	cmp    ax,0x6
+  cc:	0f 84 4f ff ff ff    	je     21 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x21>
+  d2:	e9 00 00 00 00       	jmp    d7 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0xd7>	d3: R_X86_64_PC32	.text.unlikely-0x4
+  d7:	66 0f 1f 84 00 00 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  e0:	83 e0 07             	and    eax,0x7
+  e3:	ba 04 00 00 00       	mov    edx,0x4
+  e8:	8b 44 87 30          	mov    eax,DWORD PTR [rdi+rax*4+0x30]
+  ec:	66 89 57 28          	mov    WORD PTR [rdi+0x28],dx
+  f0:	89 47 10             	mov    DWORD PTR [rdi+0x10],eax
+  f3:	c3                   	ret
+  f4:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  f8:	8b 47 54             	mov    eax,DWORD PTR [rdi+0x54]
+  fb:	83 e0 07             	and    eax,0x7
+  fe:	83 44 87 30 08       	add    DWORD PTR [rdi+rax*4+0x30],0x8
+ 103:	8b 47 54             	mov    eax,DWORD PTR [rdi+0x54]
+ 106:	83 c0 01             	add    eax,0x1
+ 109:	e9 72 ff ff ff       	jmp    80 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]+0x80>
+ 10e:	66 90                	xchg   ax,ax
+
+0000000000000110 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]>:
+ 110:	66 83 4f 28 01       	or     WORD PTR [rdi+0x28],0x1
+ 115:	e9 e6 fe ff ff       	jmp    0 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]>
+ 11a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000000120 <benign_counter(unsigned int, unsigned int)>:
+ 120:	41 54                	push   r12
+ 122:	41 89 f4             	mov    r12d,esi
+ 125:	55                   	push   rbp
+ 126:	89 d5                	mov    ebp,edx
+ 128:	53                   	push   rbx
+ 129:	48 89 fb             	mov    rbx,rdi
+ 12c:	bf 60 00 00 00       	mov    edi,0x60
+ 131:	e8 00 00 00 00       	call   136 <benign_counter(unsigned int, unsigned int)+0x16>	132: R_X86_64_PLT32	Counter::promise_type::operator new(unsigned long)-0x4
+ 136:	48 8d 15 d3 ff ff ff 	lea    rdx,[rip+0xffffffffffffffd3]        # 110 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .destroy]>
+ 13d:	48 8d 0d bc fe ff ff 	lea    rcx,[rip+0xfffffffffffffebc]        # 0 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor]>
+ 144:	66 48 0f 6e ca       	movq   xmm1,rdx
+ 149:	66 48 0f 6e c1       	movq   xmm0,rcx
+ 14e:	ba 02 00 00 00       	mov    edx,0x2
+ 153:	89 68 24             	mov    DWORD PTR [rax+0x24],ebp
+ 156:	66 0f 6c c1          	punpcklqdq xmm0,xmm1
+ 15a:	c6 40 2a 01          	mov    BYTE PTR [rax+0x2a],0x1
+ 15e:	44 89 60 20          	mov    DWORD PTR [rax+0x20],r12d
+ 162:	c7 40 10 00 00 00 00 	mov    DWORD PTR [rax+0x10],0x0
+ 169:	0f 11 00             	movups XMMWORD PTR [rax],xmm0
+ 16c:	48 89 03             	mov    QWORD PTR [rbx],rax
+ 16f:	48 89 40 18          	mov    QWORD PTR [rax+0x18],rax
+ 173:	c6 40 2b 00          	mov    BYTE PTR [rax+0x2b],0x0
+ 177:	66 89 50 28          	mov    WORD PTR [rax+0x28],dx
+ 17b:	48 89 d8             	mov    rax,rbx
+ 17e:	5b                   	pop    rbx
+ 17f:	5d                   	pop    rbp
+ 180:	41 5c                	pop    r12
+ 182:	c3                   	ret
+
+Disassembly of section .text.unlikely:
+
+0000000000000000 <benign_counter(benign_counter(unsigned int, unsigned int)::_Z14benign_counterjj.Frame*) [clone .actor] [clone .cold]>:
+   0:	0f 0b                	ud2
